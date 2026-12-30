@@ -641,6 +641,79 @@ proxy-groups:
   - 🇸🇪 SE-家宽-01 2.3MB/s vmess
   - 🇭🇷 HR-家宽-01 2.1MB/s vmess
   - 🇳🇱 NL-家宽-05 2.1MB/s ss
+- name: 🚀 手动选择
+  type: select
+  proxies:
+  - 🇩🇪 DE-机房-01 3.6MB/s vless
+  - 🇪🇸 ES-机房-01 3.4MB/s ss
+  - 🇬🇧 GB-机房-01 3.0MB/s vless
+  - 🇩🇪 DE-机房-02 2.7MB/s vless
+  - 🇩🇪 DE-机房-03 2.6MB/s vless
+  - 🇮🇹 IT-机房-01 2.5MB/s ss
+  - 🇵🇱 PL-机房-01 2.2MB/s vmess
+  - 🇩🇪 DE-机房-04 2.1MB/s vmess
+  - 🇦🇹 AT-机房-01 2.1MB/s vmess
+  - 🇮🇹 IT-机房-02 2.1MB/s ss
+  - 🇨🇭 CH-家宽-01 3.8MB/s ss
+  - 🇹🇲 TM-家宽-01 3.6MB/s vmess
+  - 🇩🇪 DE-家宽-01 3.5MB/s vless
+  - 🇳🇱 NL-家宽-01 3.2MB/s ss
+  - 🇳🇱 NL-家宽-02 3.2MB/s ss
+  - 🇧🇪 BE-家宽-01 3.2MB/s vmess
+  - 🇮🇹 IT-家宽-01 3.1MB/s vmess
+  - 🇮🇸 IS-家宽-01 3.0MB/s vmess
+  - 🇳🇱 NL-家宽-03 2.6MB/s ss
+  - 🇬🇧 GB-家宽-01 2.6MB/s vmess
+  - 🇳🇱 NL-家宽-04 2.5MB/s ss
+  - 🇳🇴 NO-家宽-01 2.5MB/s vmess
+  - 🇧🇪 BE-家宽-02 2.4MB/s vmess
+  - 🇸🇰 SK-家宽-01 2.4MB/s vmess
+  - 🇪🇸 ES-家宽-01 2.3MB/s vmess
+  - 🇸🇪 SE-家宽-01 2.3MB/s vmess
+  - 🇭🇷 HR-家宽-01 2.1MB/s vmess
+  - 🇳🇱 NL-家宽-05 2.1MB/s ss
+  - 🇨🇭 CH-落地-01 3.8MB/s ss
+  - 🇹🇲 TM-落地-01 3.6MB/s vmess
+  - 🇩🇪 DE-落地-01 3.5MB/s vless
+  - 🇳🇱 NL-落地-01 3.2MB/s ss
+  - 🇳🇱 NL-落地-02 3.2MB/s ss
+  - 🇧🇪 BE-落地-01 3.2MB/s vmess
+  - 🇮🇹 IT-落地-01 3.1MB/s vmess
+  - 🇮🇸 IS-落地-01 3.0MB/s vmess
+  - 🇳🇱 NL-落地-03 2.6MB/s ss
+  - 🇬🇧 GB-落地-01 2.6MB/s vmess
+  - 🇳🇱 NL-落地-04 2.5MB/s ss
+  - 🇳🇴 NO-落地-01 2.5MB/s vmess
+  - 🇧🇪 BE-落地-02 2.4MB/s vmess
+  - 🇸🇰 SK-落地-01 2.4MB/s vmess
+  - 🇪🇸 ES-落地-01 2.3MB/s vmess
+  - 🇸🇪 SE-落地-01 2.3MB/s vmess
+  - 🇭🇷 HR-落地-01 2.1MB/s vmess
+  - 🇳🇱 NL-落地-05 2.1MB/s ss
+- name: 🌐 CDN自动选择
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇩🇪 DE-机房-01 3.6MB/s vless
+  - 🇪🇸 ES-机房-01 3.4MB/s ss
+  - 🇬🇧 GB-机房-01 3.0MB/s vless
+  - 🇩🇪 DE-机房-02 2.7MB/s vless
+  - 🇩🇪 DE-机房-03 2.6MB/s vless
+  - 🇮🇹 IT-机房-01 2.5MB/s ss
+  - 🇵🇱 PL-机房-01 2.2MB/s vmess
+  - 🇩🇪 DE-机房-04 2.1MB/s vmess
+  - 🇦🇹 AT-机房-01 2.1MB/s vmess
+  - 🇮🇹 IT-机房-02 2.1MB/s ss
+- name: GLOBAL
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🏠 落地选择
+  - 🚀 手动选择
+  - DIRECT
 rules:
 - DOMAIN-SUFFIX,opencode.ai,DIRECT
 - DOMAIN-SUFFIX,models.opencode.ai,DIRECT
