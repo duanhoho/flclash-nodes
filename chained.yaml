@@ -1,4 +1,5 @@
-# 私人链式版：你 -> Altare(荷兰) -> 采集节点 -> 出口。含私人节点，勿公开
+# 链式订阅 更新于 2026-12-30 15:22 (Asia/Shanghai)
+# 第一跳荷兰 Altare，第二跳采集节点（荷兰测通 github/google/youtube/muse.ai 且 >2MB/s）机房 1 / 家宽 10
 port: 7890
 socks-port: 7891
 mixed-port: 7892
@@ -51,26 +52,41 @@ proxies:
   udp: true
   tls: false
   network: tcp
-  name: 🇩🇪 DE-机房-01 3.6MB/s vless
+  name: '🇩🇪 DE-机房 4.3MB/s vless #2'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 151.247.88.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇸🇪 SE-家宽 3.1MB/s vmess #3'
   dialer-proxy: ⭐ 前置-Altare
 - cipher: chacha20-ietf-poly1305
-  password: rvwD6ST56X0IqCVxinkkz7
-  port: 22
-  server: 54.36.209.221
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 178.83.185.156
   type: ss
-  name: 🇫🇷 FR-机房-01 3.6MB/s ss
-  dialer-proxy: ⭐ 前置-Altare
-- type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-  tls: false
-  network: tcp
-  name: 🇬🇧 GB-机房-01 3.2MB/s vless
+  name: '🇳🇱 NL-家宽 2.4MB/s ss #4'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
-  server: 217.79.119.67
+  server: 151.247.78.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇪🇸 ES-家宽 2.2MB/s vmess #5'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 178.94.237.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -79,17 +95,10 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: 🇸🇰 SK-机房-01 2.3MB/s vmess
-  dialer-proxy: ⭐ 前置-Altare
-- cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-  port: 443
-  server: 66.163.117.245
-  type: ss
-  name: 🇬🇧 GB-机房-02 2.1MB/s ss
+  name: '🇺🇦 UA-家宽 2.2MB/s vmess #6'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
-  server: 138.199.55.230
+  server: 188.191.111.28
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -98,18 +107,10 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: 🇸🇪 SE-机房-01 2.1MB/s vmess
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 47.87.178.216
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-  name: 🇩🇪 DE-家宽-01 3.0MB/s ss
+  name: '🇧🇪 BE-家宽 2.1MB/s vmess #7'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
-  server: 158.173.198.8
+  server: 212.60.154.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -118,169 +119,154 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: 🇱🇺 LU-家宽-01 2.7MB/s vmess
+  name: '🇹🇲 TM-家宽 2.1MB/s vmess #8'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 185.164.175.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇮🇹 IT-家宽 2.1MB/s vmess #9'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 82.152.192.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇧🇪 BE-家宽 2.1MB/s vmess #10'
   dialer-proxy: ⭐ 前置-Altare
 - cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.178
   type: ss
-  name: 🇳🇱 NL-家宽-01 2.5MB/s ss
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 87.86.208.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇱🇹 LT-家宽-01 2.5MB/s vmess
+  name: '🇳🇱 NL-家宽 2.1MB/s ss #11'
   dialer-proxy: ⭐ 前置-Altare
 - cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 193.29.139.198
+  server: 82.38.31.216
   type: ss
-  name: 🇳🇱 NL-家宽-02 2.3MB/s ss
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 158.173.198.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇱🇺 LU-家宽-02 2.3MB/s vmess
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 82.110.60.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇦🇹 AT-家宽-01 2.2MB/s vmess
-  dialer-proxy: ⭐ 前置-Altare
-- cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.213
-  type: ss
-  name: 🇳🇱 NL-家宽-03 2.2MB/s ss
+  name: '🇳🇱 NL-家宽 2.0MB/s ss #12'
   dialer-proxy: ⭐ 前置-Altare
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
+  - 🏠 落地选择
   - 🏢 机房
   - 🏡 家宽
-  - 🚀 手动选择
+  - 🌐 全局
+  - DIRECT
+- name: ⭐ 前置-Altare
+  type: select
+  proxies:
+  - Altare-Hy2
+  - Altare-VLESS
 - name: 🌐 全局
   type: select
   proxies:
-  - 🚀 节点选择
-  - 🇩🇪 DE-机房-01 3.6MB/s vless
-  - 🇫🇷 FR-机房-01 3.6MB/s ss
-  - 🇬🇧 GB-机房-01 3.2MB/s vless
-  - 🇸🇰 SK-机房-01 2.3MB/s vmess
-  - 🇬🇧 GB-机房-02 2.1MB/s ss
-  - 🇸🇪 SE-机房-01 2.1MB/s vmess
-  - 🇩🇪 DE-家宽-01 3.0MB/s ss
-  - 🇱🇺 LU-家宽-01 2.7MB/s vmess
-  - 🇳🇱 NL-家宽-01 2.5MB/s ss
-  - 🇱🇹 LT-家宽-01 2.5MB/s vmess
-  - 🇳🇱 NL-家宽-02 2.3MB/s ss
-  - 🇱🇺 LU-家宽-02 2.3MB/s vmess
-  - 🇦🇹 AT-家宽-01 2.2MB/s vmess
-  - 🇳🇱 NL-家宽-03 2.2MB/s ss
+  - '🇩🇪 DE-机房 4.3MB/s vless #2'
+  - '🇸🇪 SE-家宽 3.1MB/s vmess #3'
+  - '🇳🇱 NL-家宽 2.4MB/s ss #4'
+  - '🇪🇸 ES-家宽 2.2MB/s vmess #5'
+  - '🇺🇦 UA-家宽 2.2MB/s vmess #6'
+  - '🇧🇪 BE-家宽 2.1MB/s vmess #7'
+  - '🇹🇲 TM-家宽 2.1MB/s vmess #8'
+  - '🇮🇹 IT-家宽 2.1MB/s vmess #9'
+  - '🇧🇪 BE-家宽 2.1MB/s vmess #10'
+  - '🇳🇱 NL-家宽 2.1MB/s ss #11'
+  - '🇳🇱 NL-家宽 2.0MB/s ss #12'
+  - Altare-Hy2
+  - Altare-VLESS
+  - DIRECT
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
+  tolerance: 50
   proxies: &id003
-  - 🇩🇪 DE-机房-01 3.6MB/s vless
-  - 🇫🇷 FR-机房-01 3.6MB/s ss
-  - 🇬🇧 GB-机房-01 3.2MB/s vless
-  - 🇸🇰 SK-机房-01 2.3MB/s vmess
-  - 🇬🇧 GB-机房-02 2.1MB/s ss
-  - 🇸🇪 SE-机房-01 2.1MB/s vmess
-  - 🇩🇪 DE-家宽-01 3.0MB/s ss
-  - 🇱🇺 LU-家宽-01 2.7MB/s vmess
-  - 🇳🇱 NL-家宽-01 2.5MB/s ss
-  - 🇱🇹 LT-家宽-01 2.5MB/s vmess
-  - 🇳🇱 NL-家宽-02 2.3MB/s ss
-  - 🇱🇺 LU-家宽-02 2.3MB/s vmess
-  - 🇦🇹 AT-家宽-01 2.2MB/s vmess
-  - 🇳🇱 NL-家宽-03 2.2MB/s ss
+  - '🇩🇪 DE-机房 4.3MB/s vless #2'
+  - '🇸🇪 SE-家宽 3.1MB/s vmess #3'
+  - '🇳🇱 NL-家宽 2.4MB/s ss #4'
+  - '🇪🇸 ES-家宽 2.2MB/s vmess #5'
+  - '🇺🇦 UA-家宽 2.2MB/s vmess #6'
+  - '🇧🇪 BE-家宽 2.1MB/s vmess #7'
+  - '🇹🇲 TM-家宽 2.1MB/s vmess #8'
+  - '🇮🇹 IT-家宽 2.1MB/s vmess #9'
+  - '🇧🇪 BE-家宽 2.1MB/s vmess #10'
+  - '🇳🇱 NL-家宽 2.1MB/s ss #11'
+  - '🇳🇱 NL-家宽 2.0MB/s ss #12'
 - name: 🏠 落地选择
-  type: select
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  tolerance: 50
   proxies: &id002
-  - 🇩🇪 DE-家宽-01 3.0MB/s ss
-  - 🇱🇺 LU-家宽-01 2.7MB/s vmess
-  - 🇳🇱 NL-家宽-01 2.5MB/s ss
-  - 🇱🇹 LT-家宽-01 2.5MB/s vmess
-  - 🇳🇱 NL-家宽-02 2.3MB/s ss
-  - 🇱🇺 LU-家宽-02 2.3MB/s vmess
-  - 🇦🇹 AT-家宽-01 2.2MB/s vmess
-  - 🇳🇱 NL-家宽-03 2.2MB/s ss
+  - '🇸🇪 SE-家宽 3.1MB/s vmess #3'
+  - '🇳🇱 NL-家宽 2.4MB/s ss #4'
+  - '🇪🇸 ES-家宽 2.2MB/s vmess #5'
+  - '🇺🇦 UA-家宽 2.2MB/s vmess #6'
+  - '🇧🇪 BE-家宽 2.1MB/s vmess #7'
+  - '🇹🇲 TM-家宽 2.1MB/s vmess #8'
+  - '🇮🇹 IT-家宽 2.1MB/s vmess #9'
+  - '🇧🇪 BE-家宽 2.1MB/s vmess #10'
+  - '🇳🇱 NL-家宽 2.1MB/s ss #11'
+  - '🇳🇱 NL-家宽 2.0MB/s ss #12'
 - name: 🏢 机房
   type: select
   proxies: &id001
-  - 🇩🇪 DE-机房-01 3.6MB/s vless
-  - 🇫🇷 FR-机房-01 3.6MB/s ss
-  - 🇬🇧 GB-机房-01 3.2MB/s vless
-  - 🇸🇰 SK-机房-01 2.3MB/s vmess
-  - 🇬🇧 GB-机房-02 2.1MB/s ss
-  - 🇸🇪 SE-机房-01 2.1MB/s vmess
+  - '🇩🇪 DE-机房 4.3MB/s vless #2'
 - name: 🏢 机房自动
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
+  tolerance: 50
   proxies: *id001
 - name: 🏡 家宽
   type: select
   proxies: *id002
 - name: 🚀 手动选择
   type: select
-  proxies: *id003
+  proxies:
+  - '🇩🇪 DE-机房 4.3MB/s vless #2'
+  - '🇸🇪 SE-家宽 3.1MB/s vmess #3'
+  - '🇳🇱 NL-家宽 2.4MB/s ss #4'
+  - '🇪🇸 ES-家宽 2.2MB/s vmess #5'
+  - '🇺🇦 UA-家宽 2.2MB/s vmess #6'
+  - '🇧🇪 BE-家宽 2.1MB/s vmess #7'
+  - '🇹🇲 TM-家宽 2.1MB/s vmess #8'
+  - '🇮🇹 IT-家宽 2.1MB/s vmess #9'
+  - '🇧🇪 BE-家宽 2.1MB/s vmess #10'
+  - '🇳🇱 NL-家宽 2.1MB/s ss #11'
+  - '🇳🇱 NL-家宽 2.0MB/s ss #12'
+  - Altare-Hy2
+  - Altare-VLESS
 - name: 🌐 CDN自动选择
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
-  proxies: *id001
+  tolerance: 50
+  proxies: *id003
 - name: GLOBAL
   type: select
   proxies:
   - 🚀 节点选择
-  - 🇩🇪 DE-机房-01 3.6MB/s vless
-  - 🇫🇷 FR-机房-01 3.6MB/s ss
-  - 🇬🇧 GB-机房-01 3.2MB/s vless
-  - 🇸🇰 SK-机房-01 2.3MB/s vmess
-  - 🇬🇧 GB-机房-02 2.1MB/s ss
-  - 🇸🇪 SE-机房-01 2.1MB/s vmess
-  - 🇩🇪 DE-家宽-01 3.0MB/s ss
-  - 🇱🇺 LU-家宽-01 2.7MB/s vmess
-  - 🇳🇱 NL-家宽-01 2.5MB/s ss
-  - 🇱🇹 LT-家宽-01 2.5MB/s vmess
-  - 🇳🇱 NL-家宽-02 2.3MB/s ss
-  - 🇱🇺 LU-家宽-02 2.3MB/s vmess
-  - 🇦🇹 AT-家宽-01 2.2MB/s vmess
-  - 🇳🇱 NL-家宽-03 2.2MB/s ss
-- name: ⭐ 前置-Altare
-  type: select
-  proxies:
-  - Altare-Hy2
-  - Altare-VLESS
+  - ♻️ 自动选择
+  - 🏠 落地选择
+  - 🚀 手动选择
+  - DIRECT
 rules:
 - DOMAIN-SUFFIX,opencode.ai,DIRECT
 - DOMAIN-SUFFIX,models.opencode.ai,DIRECT
