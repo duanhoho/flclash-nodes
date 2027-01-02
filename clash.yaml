@@ -1,6 +1,6 @@
-# 自动采集订阅 更新于 2027-01-02 17:49 (Asia/Shanghai)
+# 自动采集订阅 更新于 2027-01-02 19:06 (Asia/Shanghai)
 # 全部节点在荷兰测通 github/google/youtube/muse.ai 且测速 >2MB/s
-# 机房 39 / 家宽 40 / 落地(机房前置+家宽出口) 40
+# 机房 3 / 家宽 3 / 落地(机房前置+家宽出口) 3
 port: 7890
 socks-port: 7891
 mixed-port: 7892
@@ -20,111 +20,6 @@ dns:
   - https://dns.google/dns-query
   - https://cloudflare-dns.com/dns-query
 proxies:
-- type: ss
-  server: 8.216.18.189
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-  name: 🇯🇵 JP-机房-01 3.6MB/s ss
-- type: vless
-  server: 138.2.102.168
-  port: 45119
-  uuid: 61d839a8-2bc8-4739-a737-585d8fa38350
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 138.2.102.168
-  name: 🇸🇬 SG-机房-01 2.6MB/s vless
-- type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-  name: 🇬🇧 GB-机房-01 5.4MB/s vless
-- type: ss
-  server: 57.129.113.16
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  udp: true
-  name: 🇩🇪 DE-机房-01 5.3MB/s ss
-- type: vless
-  server: 177.202.94.2
-  port: 443
-  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
-  udp: true
-  tls: true
-  network: tcp
-  servername: 1.1.1.1
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-  name: 🇬🇧 GB-机房-02 5.1MB/s vless
-- type: ss
-  server: 169.150.210.233
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-  name: 🇩🇪 DE-机房-02 4.9MB/s ss
-- type: ss
-  server: 82.38.31.49
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇽🇽 XX-机房-01 4.9MB/s ss
-- type: ss
-  server: 146.70.20.147
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-  name: 🇩🇪 DE-机房-03 4.8MB/s ss
-- type: ss
-  server: 109.201.152.181
-  port: 443
-  cipher: aes-128-cfb
-  password: shadowsocks
-  udp: true
-  name: 🇳🇱 NL-机房-01 4.6MB/s ss
-- type: ss
-  server: 108.181.124.226
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 6daLqV3AjUb3
-  udp: true
-  name: 🇳🇱 NL-机房-02 3.9MB/s ss
-- type: vmess
-  server: 136.176.125.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇰🇿 KZ-机房-01 3.8MB/s vmess
-- type: hysteria2
-  server: 171.22.183.158
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  name: 🇳🇱 NL-机房-03 3.3MB/s hysteria2
-- type: vmess
-  server: 151.242.31.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇩🇪 DE-机房-04 3.2MB/s vmess
 - type: vmess
   server: 151.242.31.60
   port: 11371
@@ -134,927 +29,95 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-  name: 🇩🇪 DE-机房-05 3.0MB/s vmess
-- type: hysteria2
-  server: 50.7.38.243
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  sni: promo.betust.net
-  skip-cert-verify: true
-  name: 🇳🇱 NL-机房-04 2.9MB/s hysteria2
-- type: vmess
-  server: 64.204.147.242
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  name: 🇽🇽 XX-机房-01 3.5MB/s vmess
+- client-fingerprint: chrome
+  network: ws
+  port: 2096
+  server: 104.19.222.91
+  servername: c1.arvnovin.cv
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5a87dc2f-3673-4a0f-a2f4-5e3bb90cda56
+  ws-opts:
+    headers:
+      Host: c1.arvnovin.cv
+    path: /assets/v2/sync
+  name: 🇩🇪 DE-机房-01 2.2MB/s vless
+- type: vless
+  server: 87.229.35.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
-  servername: xmfhlpy.com
-  name: 🇩🇪 DE-机房-06 2.8MB/s vmess
-- type: vmess
-  server: 64.204.147.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇩🇪 DE-机房-07 2.8MB/s vmess
-- type: ss
-  server: 64.204.147.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇩🇪 DE-机房-08 2.7MB/s ss
-- type: ss
-  server: 79.127.169.139
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇫🇷 FR-机房-01 2.7MB/s ss
-- type: vmess
-  server: 82.153.62.135
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇩🇪 DE-机房-09 2.6MB/s vmess
-- type: ss
-  server: 95.177.109.35
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇩🇪 DE-机房-10 2.6MB/s ss
-- type: vmess
-  server: 82.153.62.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇩🇪 DE-机房-11 2.6MB/s vmess
-- type: ss
-  server: 82.153.62.145
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇩🇪 DE-机房-12 2.4MB/s ss
-- type: ss
-  server: 64.204.147.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇩🇪 DE-机房-13 2.4MB/s ss
-- type: vmess
-  server: 95.155.131.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
+  flow: xtls-rprx-vision
   network: tcp
-  servername: xmfhlpy.com
-  name: 🇳🇱 NL-机房-05 2.4MB/s vmess
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: 🇫🇷 FR-机房-01 2.1MB/s vless
+- type: vless
+  server: 129.153.71.28
+  port: 28863
+  uuid: 6c7c10f8-2387-4756-ab4b-64c9c6981f0e
+  udp: true
+  tls: true
+  network: ws
+  servername: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
+  client-fingerprint: chrome
+  ws-opts: &id001
+    path: /@Marisa_kristi
+    headers:
+      Host: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
+  name: 🇹🇯 TJ-家宽-01 3.4MB/s vless
 - cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.54
+  server: 167.17.64.87
   type: ss
-  name: 🇩🇪 DE-机房-14 2.4MB/s ss
-- type: ss
-  server: 64.204.147.153
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇧🇪 BE-家宽-01 2.3MB/s ss
+- type: vless
+  network: tcp
+  server: pasarguardpanelmmd6.vahidzhv.ir
+  port: 5051
+  uuid: 7715a37f-866a-4845-8c1c-4ee7d450ac96
+  skip-cert-verify: false
+  tls: true
   udp: true
-  name: 🇩🇪 DE-机房-15 2.4MB/s ss
-- type: vmess
-  server: 185.176.204.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  tfo: false
+  name: 🇮🇸 IS-家宽-01 2.2MB/s vless
+- type: vless
+  server: 129.153.71.28
+  port: 28863
+  uuid: 6c7c10f8-2387-4756-ab4b-64c9c6981f0e
   udp: true
   tls: true
-  servername: xmfhlpy.com
-  name: 🇩🇪 DE-机房-16 2.3MB/s vmess
-- type: ss
-  server: 151.242.31.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇩🇪 DE-机房-17 2.3MB/s ss
-- type: ss
-  server: 95.155.131.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇳🇱 NL-机房-06 2.3MB/s ss
+  network: ws
+  servername: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
+  client-fingerprint: chrome
+  ws-opts: *id001
+  name: 🇹🇯 TJ-落地-01 3.4MB/s vless
+  dialer-proxy: 🏢 机房自动
 - cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 57.128.117.185
+  server: 167.17.64.87
   type: ss
-  udp: true
-  name: 🇫🇷 FR-机房-02 2.3MB/s ss
-- type: ss
-  server: 64.204.147.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇩🇪 DE-机房-18 2.3MB/s ss
-- type: ss
-  server: 151.242.31.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇩🇪 DE-机房-19 2.3MB/s ss
-- type: ss
-  server: 151.242.31.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇩🇪 DE-机房-20 2.2MB/s ss
-- type: ss
-  server: 158.173.134.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇬🇧 GB-机房-03 2.2MB/s ss
-- type: ss
-  server: 46.105.222.155
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇫🇷 FR-机房-03 2.2MB/s ss
-- type: ss
-  server: 95.155.131.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇳🇱 NL-机房-07 2.1MB/s ss
-- type: ss
-  server: 82.153.62.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇩🇪 DE-机房-21 2.0MB/s ss
-- type: ss
-  server: 185.176.204.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇩🇪 DE-机房-22 2.0MB/s ss
-- type: ss
-  server: 82.38.31.203
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-01 6.5MB/s ss
-- type: vmess
-  server: 158.173.199.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
+  name: 🇧🇪 BE-落地-01 2.3MB/s ss
+  dialer-proxy: 🏢 机房自动
+- type: vless
   network: tcp
-  servername: xmfhlpy.com
-  name: 🇮🇸 IS-家宽-01 5.8MB/s vmess
-- type: ss
-  server: 82.38.31.201
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-02 4.8MB/s ss
-- type: ss
-  server: 82.38.31.207
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-03 4.5MB/s ss
-- type: ss
-  server: 82.38.31.210
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-04 4.5MB/s ss
-- type: ss
-  server: 82.38.31.185
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-05 4.4MB/s ss
-- type: ss
-  server: 193.29.139.234
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: 4a2rfixophdjffa8KVA4Aa
-  udp: true
-  name: 🇳🇱 NL-家宽-06 4.2MB/s ss
-- type: ss
-  server: 82.38.31.208
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-07 4.2MB/s ss
-- type: ss
-  server: 82.38.31.205
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-08 4.2MB/s ss
-- cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.186
-  type: ss
-  name: 🇳🇱 NL-家宽-09 4.0MB/s ss
-- type: vmess
-  server: 82.23.165.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
+  server: pasarguardpanelmmd6.vahidzhv.ir
+  port: 5051
+  uuid: 7715a37f-866a-4845-8c1c-4ee7d450ac96
+  skip-cert-verify: false
   tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇳🇱 NL-家宽-10 4.0MB/s vmess
-- type: vmess
-  server: 158.173.197.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
   udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇪🇪 EE-家宽-01 3.9MB/s vmess
-- type: ss
-  server: 82.38.31.219
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-11 3.9MB/s ss
-- type: ss
-  server: 82.38.31.180
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-12 3.9MB/s ss
-- type: ss
-  server: 82.38.31.191
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-13 3.9MB/s ss
-- type: vmess
-  server: 158.173.198.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇱🇺 LU-家宽-01 3.8MB/s vmess
-- type: vmess
-  server: 158.173.196.70
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇲🇩 MD-家宽-01 3.8MB/s vmess
-- type: vmess
-  server: 87.83.235.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇪🇬 EG-家宽-01 3.8MB/s vmess
-- type: ss
-  server: 82.38.31.181
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-14 3.8MB/s ss
-- type: vmess
-  server: 178.208.178.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇩🇪 DE-家宽-01 3.8MB/s vmess
-- type: vmess
-  server: 178.92.58.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇫🇷 FR-家宽-01 3.7MB/s vmess
-- type: vmess
-  server: 82.153.62.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: none
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇩🇪 DE-家宽-02 3.7MB/s vmess
-- type: vmess
-  server: 158.173.196.72
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇲🇩 MD-家宽-02 3.7MB/s vmess
-- type: vmess
-  server: 158.173.197.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇪🇪 EE-家宽-02 3.6MB/s vmess
-- type: ss
-  server: 193.29.139.132
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-15 3.5MB/s ss
-- type: vmess
-  server: 158.173.199.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇮🇸 IS-家宽-02 3.4MB/s vmess
-- type: vmess
-  server: 82.152.192.21
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇧🇪 BE-家宽-01 3.3MB/s vmess
-- type: ss
-  server: 82.38.31.213
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-16 3.3MB/s ss
-- type: vmess
-  server: 87.86.208.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇱🇹 LT-家宽-01 3.3MB/s vmess
-- type: ss
-  server: 167.17.64.89
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇫🇷 FR-家宽-02 3.3MB/s ss
-- type: vmess
-  server: 158.173.197.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇪🇪 EE-家宽-03 3.2MB/s vmess
-- type: ss
-  server: 82.38.31.39
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇳🇱 NL-家宽-17 3.2MB/s ss
-- type: vmess
-  server: 212.60.154.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇹🇲 TM-家宽-01 3.1MB/s vmess
-- type: ss
-  server: 82.38.31.190
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-18 3.0MB/s ss
-- type: vmess
-  server: 87.86.208.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇱🇹 LT-家宽-02 3.0MB/s vmess
-- type: ss
-  server: 82.38.31.211
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-19 3.0MB/s ss
-- type: vmess
-  server: 82.152.192.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇧🇪 BE-家宽-02 3.0MB/s vmess
-- type: ss
-  server: 82.38.31.179
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-家宽-20 3.0MB/s ss
-- cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.216
-  type: ss
-  name: 🇳🇱 NL-家宽-21 2.9MB/s ss
-- type: vmess
-  server: 212.60.154.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇹🇲 TM-家宽-02 2.9MB/s vmess
-- type: ss
-  server: 82.38.31.203
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-01 6.5MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 158.173.199.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇮🇸 IS-落地-01 5.8MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.201
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-02 4.8MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.207
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-03 4.5MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.210
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-04 4.5MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.185
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-05 4.4MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 193.29.139.234
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: 4a2rfixophdjffa8KVA4Aa
-  udp: true
-  name: 🇳🇱 NL-落地-06 4.2MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.208
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-07 4.2MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.205
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-08 4.2MB/s ss
-  dialer-proxy: 🏢 机房自动
-- cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.186
-  type: ss
-  name: 🇳🇱 NL-落地-09 4.0MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 82.23.165.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇳🇱 NL-落地-10 4.0MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 158.173.197.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇪🇪 EE-落地-01 3.9MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.219
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-11 3.9MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.180
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-12 3.9MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.191
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-13 3.9MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 158.173.198.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇱🇺 LU-落地-01 3.8MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 158.173.196.70
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇲🇩 MD-落地-01 3.8MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 87.83.235.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇪🇬 EG-落地-01 3.8MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.181
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-14 3.8MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 178.208.178.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇩🇪 DE-落地-01 3.8MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 178.92.58.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇫🇷 FR-落地-01 3.7MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 82.153.62.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: none
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇩🇪 DE-落地-02 3.7MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 158.173.196.72
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇲🇩 MD-落地-02 3.7MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 158.173.197.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇪🇪 EE-落地-02 3.6MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 193.29.139.132
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-15 3.5MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 158.173.199.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇮🇸 IS-落地-02 3.4MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 82.152.192.21
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇧🇪 BE-落地-01 3.3MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.213
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-16 3.3MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 87.86.208.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇱🇹 LT-落地-01 3.3MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 167.17.64.89
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: 🇫🇷 FR-落地-02 3.3MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 158.173.197.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇪🇪 EE-落地-03 3.2MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.39
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: 🇳🇱 NL-落地-17 3.2MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 212.60.154.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇹🇲 TM-落地-01 3.1MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.190
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-18 3.0MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 87.86.208.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇱🇹 LT-落地-02 3.0MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.211
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-19 3.0MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 82.152.192.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: 🇧🇪 BE-落地-02 3.0MB/s vmess
-  dialer-proxy: 🏢 机房自动
-- type: ss
-  server: 82.38.31.179
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: 🇳🇱 NL-落地-20 3.0MB/s ss
-  dialer-proxy: 🏢 机房自动
-- cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.216
-  type: ss
-  name: 🇳🇱 NL-落地-21 2.9MB/s ss
-  dialer-proxy: 🏢 机房自动
-- type: vmess
-  server: 212.60.154.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: 🇹🇲 TM-落地-02 2.9MB/s vmess
+  tfo: false
+  name: 🇮🇸 IS-落地-01 2.2MB/s vless
   dialer-proxy: 🏢 机房自动
 proxy-groups:
 - name: 🚀 节点选择
@@ -1069,125 +132,15 @@ proxy-groups:
 - name: 🌐 全局
   type: select
   proxies:
-  - 🇯🇵 JP-机房-01 3.6MB/s ss
-  - 🇸🇬 SG-机房-01 2.6MB/s vless
-  - 🇬🇧 GB-机房-01 5.4MB/s vless
-  - 🇩🇪 DE-机房-01 5.3MB/s ss
-  - 🇬🇧 GB-机房-02 5.1MB/s vless
-  - 🇩🇪 DE-机房-02 4.9MB/s ss
-  - 🇽🇽 XX-机房-01 4.9MB/s ss
-  - 🇩🇪 DE-机房-03 4.8MB/s ss
-  - 🇳🇱 NL-机房-01 4.6MB/s ss
-  - 🇳🇱 NL-机房-02 3.9MB/s ss
-  - 🇰🇿 KZ-机房-01 3.8MB/s vmess
-  - 🇳🇱 NL-机房-03 3.3MB/s hysteria2
-  - 🇩🇪 DE-机房-04 3.2MB/s vmess
-  - 🇩🇪 DE-机房-05 3.0MB/s vmess
-  - 🇳🇱 NL-机房-04 2.9MB/s hysteria2
-  - 🇩🇪 DE-机房-06 2.8MB/s vmess
-  - 🇩🇪 DE-机房-07 2.8MB/s vmess
-  - 🇩🇪 DE-机房-08 2.7MB/s ss
-  - 🇫🇷 FR-机房-01 2.7MB/s ss
-  - 🇩🇪 DE-机房-09 2.6MB/s vmess
-  - 🇩🇪 DE-机房-10 2.6MB/s ss
-  - 🇩🇪 DE-机房-11 2.6MB/s vmess
-  - 🇩🇪 DE-机房-12 2.4MB/s ss
-  - 🇩🇪 DE-机房-13 2.4MB/s ss
-  - 🇳🇱 NL-机房-05 2.4MB/s vmess
-  - 🇩🇪 DE-机房-14 2.4MB/s ss
-  - 🇩🇪 DE-机房-15 2.4MB/s ss
-  - 🇩🇪 DE-机房-16 2.3MB/s vmess
-  - 🇩🇪 DE-机房-17 2.3MB/s ss
-  - 🇳🇱 NL-机房-06 2.3MB/s ss
-  - 🇫🇷 FR-机房-02 2.3MB/s ss
-  - 🇩🇪 DE-机房-18 2.3MB/s ss
-  - 🇩🇪 DE-机房-19 2.3MB/s ss
-  - 🇩🇪 DE-机房-20 2.2MB/s ss
-  - 🇬🇧 GB-机房-03 2.2MB/s ss
-  - 🇫🇷 FR-机房-03 2.2MB/s ss
-  - 🇳🇱 NL-机房-07 2.1MB/s ss
-  - 🇩🇪 DE-机房-21 2.0MB/s ss
-  - 🇩🇪 DE-机房-22 2.0MB/s ss
-  - 🇳🇱 NL-家宽-01 6.5MB/s ss
-  - 🇮🇸 IS-家宽-01 5.8MB/s vmess
-  - 🇳🇱 NL-家宽-02 4.8MB/s ss
-  - 🇳🇱 NL-家宽-03 4.5MB/s ss
-  - 🇳🇱 NL-家宽-04 4.5MB/s ss
-  - 🇳🇱 NL-家宽-05 4.4MB/s ss
-  - 🇳🇱 NL-家宽-06 4.2MB/s ss
-  - 🇳🇱 NL-家宽-07 4.2MB/s ss
-  - 🇳🇱 NL-家宽-08 4.2MB/s ss
-  - 🇳🇱 NL-家宽-09 4.0MB/s ss
-  - 🇳🇱 NL-家宽-10 4.0MB/s vmess
-  - 🇪🇪 EE-家宽-01 3.9MB/s vmess
-  - 🇳🇱 NL-家宽-11 3.9MB/s ss
-  - 🇳🇱 NL-家宽-12 3.9MB/s ss
-  - 🇳🇱 NL-家宽-13 3.9MB/s ss
-  - 🇱🇺 LU-家宽-01 3.8MB/s vmess
-  - 🇲🇩 MD-家宽-01 3.8MB/s vmess
-  - 🇪🇬 EG-家宽-01 3.8MB/s vmess
-  - 🇳🇱 NL-家宽-14 3.8MB/s ss
-  - 🇩🇪 DE-家宽-01 3.8MB/s vmess
-  - 🇫🇷 FR-家宽-01 3.7MB/s vmess
-  - 🇩🇪 DE-家宽-02 3.7MB/s vmess
-  - 🇲🇩 MD-家宽-02 3.7MB/s vmess
-  - 🇪🇪 EE-家宽-02 3.6MB/s vmess
-  - 🇳🇱 NL-家宽-15 3.5MB/s ss
-  - 🇮🇸 IS-家宽-02 3.4MB/s vmess
-  - 🇧🇪 BE-家宽-01 3.3MB/s vmess
-  - 🇳🇱 NL-家宽-16 3.3MB/s ss
-  - 🇱🇹 LT-家宽-01 3.3MB/s vmess
-  - 🇫🇷 FR-家宽-02 3.3MB/s ss
-  - 🇪🇪 EE-家宽-03 3.2MB/s vmess
-  - 🇳🇱 NL-家宽-17 3.2MB/s ss
-  - 🇹🇲 TM-家宽-01 3.1MB/s vmess
-  - 🇳🇱 NL-家宽-18 3.0MB/s ss
-  - 🇱🇹 LT-家宽-02 3.0MB/s vmess
-  - 🇳🇱 NL-家宽-19 3.0MB/s ss
-  - 🇧🇪 BE-家宽-02 3.0MB/s vmess
-  - 🇳🇱 NL-家宽-20 3.0MB/s ss
-  - 🇳🇱 NL-家宽-21 2.9MB/s ss
-  - 🇹🇲 TM-家宽-02 2.9MB/s vmess
-  - 🇳🇱 NL-落地-01 6.5MB/s ss
-  - 🇮🇸 IS-落地-01 5.8MB/s vmess
-  - 🇳🇱 NL-落地-02 4.8MB/s ss
-  - 🇳🇱 NL-落地-03 4.5MB/s ss
-  - 🇳🇱 NL-落地-04 4.5MB/s ss
-  - 🇳🇱 NL-落地-05 4.4MB/s ss
-  - 🇳🇱 NL-落地-06 4.2MB/s ss
-  - 🇳🇱 NL-落地-07 4.2MB/s ss
-  - 🇳🇱 NL-落地-08 4.2MB/s ss
-  - 🇳🇱 NL-落地-09 4.0MB/s ss
-  - 🇳🇱 NL-落地-10 4.0MB/s vmess
-  - 🇪🇪 EE-落地-01 3.9MB/s vmess
-  - 🇳🇱 NL-落地-11 3.9MB/s ss
-  - 🇳🇱 NL-落地-12 3.9MB/s ss
-  - 🇳🇱 NL-落地-13 3.9MB/s ss
-  - 🇱🇺 LU-落地-01 3.8MB/s vmess
-  - 🇲🇩 MD-落地-01 3.8MB/s vmess
-  - 🇪🇬 EG-落地-01 3.8MB/s vmess
-  - 🇳🇱 NL-落地-14 3.8MB/s ss
-  - 🇩🇪 DE-落地-01 3.8MB/s vmess
-  - 🇫🇷 FR-落地-01 3.7MB/s vmess
-  - 🇩🇪 DE-落地-02 3.7MB/s vmess
-  - 🇲🇩 MD-落地-02 3.7MB/s vmess
-  - 🇪🇪 EE-落地-02 3.6MB/s vmess
-  - 🇳🇱 NL-落地-15 3.5MB/s ss
-  - 🇮🇸 IS-落地-02 3.4MB/s vmess
-  - 🇧🇪 BE-落地-01 3.3MB/s vmess
-  - 🇳🇱 NL-落地-16 3.3MB/s ss
-  - 🇱🇹 LT-落地-01 3.3MB/s vmess
-  - 🇫🇷 FR-落地-02 3.3MB/s ss
-  - 🇪🇪 EE-落地-03 3.2MB/s vmess
-  - 🇳🇱 NL-落地-17 3.2MB/s ss
-  - 🇹🇲 TM-落地-01 3.1MB/s vmess
-  - 🇳🇱 NL-落地-18 3.0MB/s ss
-  - 🇱🇹 LT-落地-02 3.0MB/s vmess
-  - 🇳🇱 NL-落地-19 3.0MB/s ss
-  - 🇧🇪 BE-落地-02 3.0MB/s vmess
-  - 🇳🇱 NL-落地-20 3.0MB/s ss
-  - 🇳🇱 NL-落地-21 2.9MB/s ss
-  - 🇹🇲 TM-落地-02 2.9MB/s vmess
+  - 🇽🇽 XX-机房-01 3.5MB/s vmess
+  - 🇩🇪 DE-机房-01 2.2MB/s vless
+  - 🇫🇷 FR-机房-01 2.1MB/s vless
+  - 🇹🇯 TJ-家宽-01 3.4MB/s vless
+  - 🇧🇪 BE-家宽-01 2.3MB/s ss
+  - 🇮🇸 IS-家宽-01 2.2MB/s vless
+  - 🇹🇯 TJ-落地-01 3.4MB/s vless
+  - 🇧🇪 BE-落地-01 2.3MB/s ss
+  - 🇮🇸 IS-落地-01 2.2MB/s vless
   - DIRECT
 - name: ♻️ 自动选择
   type: url-test
@@ -1195,398 +148,67 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - 🇯🇵 JP-机房-01 3.6MB/s ss
-  - 🇸🇬 SG-机房-01 2.6MB/s vless
-  - 🇬🇧 GB-机房-01 5.4MB/s vless
-  - 🇩🇪 DE-机房-01 5.3MB/s ss
-  - 🇬🇧 GB-机房-02 5.1MB/s vless
-  - 🇩🇪 DE-机房-02 4.9MB/s ss
-  - 🇽🇽 XX-机房-01 4.9MB/s ss
-  - 🇩🇪 DE-机房-03 4.8MB/s ss
-  - 🇳🇱 NL-机房-01 4.6MB/s ss
-  - 🇳🇱 NL-机房-02 3.9MB/s ss
-  - 🇰🇿 KZ-机房-01 3.8MB/s vmess
-  - 🇳🇱 NL-机房-03 3.3MB/s hysteria2
-  - 🇩🇪 DE-机房-04 3.2MB/s vmess
-  - 🇩🇪 DE-机房-05 3.0MB/s vmess
-  - 🇳🇱 NL-机房-04 2.9MB/s hysteria2
-  - 🇩🇪 DE-机房-06 2.8MB/s vmess
-  - 🇩🇪 DE-机房-07 2.8MB/s vmess
-  - 🇩🇪 DE-机房-08 2.7MB/s ss
-  - 🇫🇷 FR-机房-01 2.7MB/s ss
-  - 🇩🇪 DE-机房-09 2.6MB/s vmess
-  - 🇩🇪 DE-机房-10 2.6MB/s ss
-  - 🇩🇪 DE-机房-11 2.6MB/s vmess
-  - 🇩🇪 DE-机房-12 2.4MB/s ss
-  - 🇩🇪 DE-机房-13 2.4MB/s ss
-  - 🇳🇱 NL-机房-05 2.4MB/s vmess
-  - 🇩🇪 DE-机房-14 2.4MB/s ss
-  - 🇩🇪 DE-机房-15 2.4MB/s ss
-  - 🇩🇪 DE-机房-16 2.3MB/s vmess
-  - 🇩🇪 DE-机房-17 2.3MB/s ss
-  - 🇳🇱 NL-机房-06 2.3MB/s ss
-  - 🇫🇷 FR-机房-02 2.3MB/s ss
-  - 🇩🇪 DE-机房-18 2.3MB/s ss
-  - 🇩🇪 DE-机房-19 2.3MB/s ss
-  - 🇩🇪 DE-机房-20 2.2MB/s ss
-  - 🇬🇧 GB-机房-03 2.2MB/s ss
-  - 🇫🇷 FR-机房-03 2.2MB/s ss
-  - 🇳🇱 NL-机房-07 2.1MB/s ss
-  - 🇩🇪 DE-机房-21 2.0MB/s ss
-  - 🇩🇪 DE-机房-22 2.0MB/s ss
-  - 🇳🇱 NL-家宽-01 6.5MB/s ss
-  - 🇮🇸 IS-家宽-01 5.8MB/s vmess
-  - 🇳🇱 NL-家宽-02 4.8MB/s ss
-  - 🇳🇱 NL-家宽-03 4.5MB/s ss
-  - 🇳🇱 NL-家宽-04 4.5MB/s ss
-  - 🇳🇱 NL-家宽-05 4.4MB/s ss
-  - 🇳🇱 NL-家宽-06 4.2MB/s ss
-  - 🇳🇱 NL-家宽-07 4.2MB/s ss
-  - 🇳🇱 NL-家宽-08 4.2MB/s ss
-  - 🇳🇱 NL-家宽-09 4.0MB/s ss
-  - 🇳🇱 NL-家宽-10 4.0MB/s vmess
-  - 🇪🇪 EE-家宽-01 3.9MB/s vmess
-  - 🇳🇱 NL-家宽-11 3.9MB/s ss
-  - 🇳🇱 NL-家宽-12 3.9MB/s ss
-  - 🇳🇱 NL-家宽-13 3.9MB/s ss
-  - 🇱🇺 LU-家宽-01 3.8MB/s vmess
-  - 🇲🇩 MD-家宽-01 3.8MB/s vmess
-  - 🇪🇬 EG-家宽-01 3.8MB/s vmess
-  - 🇳🇱 NL-家宽-14 3.8MB/s ss
-  - 🇩🇪 DE-家宽-01 3.8MB/s vmess
-  - 🇫🇷 FR-家宽-01 3.7MB/s vmess
-  - 🇩🇪 DE-家宽-02 3.7MB/s vmess
-  - 🇲🇩 MD-家宽-02 3.7MB/s vmess
-  - 🇪🇪 EE-家宽-02 3.6MB/s vmess
-  - 🇳🇱 NL-家宽-15 3.5MB/s ss
-  - 🇮🇸 IS-家宽-02 3.4MB/s vmess
-  - 🇧🇪 BE-家宽-01 3.3MB/s vmess
-  - 🇳🇱 NL-家宽-16 3.3MB/s ss
-  - 🇱🇹 LT-家宽-01 3.3MB/s vmess
-  - 🇫🇷 FR-家宽-02 3.3MB/s ss
-  - 🇪🇪 EE-家宽-03 3.2MB/s vmess
-  - 🇳🇱 NL-家宽-17 3.2MB/s ss
-  - 🇹🇲 TM-家宽-01 3.1MB/s vmess
-  - 🇳🇱 NL-家宽-18 3.0MB/s ss
-  - 🇱🇹 LT-家宽-02 3.0MB/s vmess
-  - 🇳🇱 NL-家宽-19 3.0MB/s ss
-  - 🇧🇪 BE-家宽-02 3.0MB/s vmess
-  - 🇳🇱 NL-家宽-20 3.0MB/s ss
-  - 🇳🇱 NL-家宽-21 2.9MB/s ss
-  - 🇹🇲 TM-家宽-02 2.9MB/s vmess
+  - 🇽🇽 XX-机房-01 3.5MB/s vmess
+  - 🇩🇪 DE-机房-01 2.2MB/s vless
+  - 🇫🇷 FR-机房-01 2.1MB/s vless
+  - 🇹🇯 TJ-家宽-01 3.4MB/s vless
+  - 🇧🇪 BE-家宽-01 2.3MB/s ss
+  - 🇮🇸 IS-家宽-01 2.2MB/s vless
 - name: 🏠 落地选择
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇳🇱 NL-落地-01 6.5MB/s ss
-  - 🇮🇸 IS-落地-01 5.8MB/s vmess
-  - 🇳🇱 NL-落地-02 4.8MB/s ss
-  - 🇳🇱 NL-落地-03 4.5MB/s ss
-  - 🇳🇱 NL-落地-04 4.5MB/s ss
-  - 🇳🇱 NL-落地-05 4.4MB/s ss
-  - 🇳🇱 NL-落地-06 4.2MB/s ss
-  - 🇳🇱 NL-落地-07 4.2MB/s ss
-  - 🇳🇱 NL-落地-08 4.2MB/s ss
-  - 🇳🇱 NL-落地-09 4.0MB/s ss
-  - 🇳🇱 NL-落地-10 4.0MB/s vmess
-  - 🇪🇪 EE-落地-01 3.9MB/s vmess
-  - 🇳🇱 NL-落地-11 3.9MB/s ss
-  - 🇳🇱 NL-落地-12 3.9MB/s ss
-  - 🇳🇱 NL-落地-13 3.9MB/s ss
-  - 🇱🇺 LU-落地-01 3.8MB/s vmess
-  - 🇲🇩 MD-落地-01 3.8MB/s vmess
-  - 🇪🇬 EG-落地-01 3.8MB/s vmess
-  - 🇳🇱 NL-落地-14 3.8MB/s ss
-  - 🇩🇪 DE-落地-01 3.8MB/s vmess
-  - 🇫🇷 FR-落地-01 3.7MB/s vmess
-  - 🇩🇪 DE-落地-02 3.7MB/s vmess
-  - 🇲🇩 MD-落地-02 3.7MB/s vmess
-  - 🇪🇪 EE-落地-02 3.6MB/s vmess
-  - 🇳🇱 NL-落地-15 3.5MB/s ss
-  - 🇮🇸 IS-落地-02 3.4MB/s vmess
-  - 🇧🇪 BE-落地-01 3.3MB/s vmess
-  - 🇳🇱 NL-落地-16 3.3MB/s ss
-  - 🇱🇹 LT-落地-01 3.3MB/s vmess
-  - 🇫🇷 FR-落地-02 3.3MB/s ss
-  - 🇪🇪 EE-落地-03 3.2MB/s vmess
-  - 🇳🇱 NL-落地-17 3.2MB/s ss
-  - 🇹🇲 TM-落地-01 3.1MB/s vmess
-  - 🇳🇱 NL-落地-18 3.0MB/s ss
-  - 🇱🇹 LT-落地-02 3.0MB/s vmess
-  - 🇳🇱 NL-落地-19 3.0MB/s ss
-  - 🇧🇪 BE-落地-02 3.0MB/s vmess
-  - 🇳🇱 NL-落地-20 3.0MB/s ss
-  - 🇳🇱 NL-落地-21 2.9MB/s ss
-  - 🇹🇲 TM-落地-02 2.9MB/s vmess
+  - 🇹🇯 TJ-落地-01 3.4MB/s vless
+  - 🇧🇪 BE-落地-01 2.3MB/s ss
+  - 🇮🇸 IS-落地-01 2.2MB/s vless
 - name: 🏢 机房
   type: select
   proxies:
   - 🏢 机房自动
-  - 🇯🇵 JP-机房-01 3.6MB/s ss
-  - 🇸🇬 SG-机房-01 2.6MB/s vless
-  - 🇬🇧 GB-机房-01 5.4MB/s vless
-  - 🇩🇪 DE-机房-01 5.3MB/s ss
-  - 🇬🇧 GB-机房-02 5.1MB/s vless
-  - 🇩🇪 DE-机房-02 4.9MB/s ss
-  - 🇽🇽 XX-机房-01 4.9MB/s ss
-  - 🇩🇪 DE-机房-03 4.8MB/s ss
-  - 🇳🇱 NL-机房-01 4.6MB/s ss
-  - 🇳🇱 NL-机房-02 3.9MB/s ss
-  - 🇰🇿 KZ-机房-01 3.8MB/s vmess
-  - 🇳🇱 NL-机房-03 3.3MB/s hysteria2
-  - 🇩🇪 DE-机房-04 3.2MB/s vmess
-  - 🇩🇪 DE-机房-05 3.0MB/s vmess
-  - 🇳🇱 NL-机房-04 2.9MB/s hysteria2
-  - 🇩🇪 DE-机房-06 2.8MB/s vmess
-  - 🇩🇪 DE-机房-07 2.8MB/s vmess
-  - 🇩🇪 DE-机房-08 2.7MB/s ss
-  - 🇫🇷 FR-机房-01 2.7MB/s ss
-  - 🇩🇪 DE-机房-09 2.6MB/s vmess
-  - 🇩🇪 DE-机房-10 2.6MB/s ss
-  - 🇩🇪 DE-机房-11 2.6MB/s vmess
-  - 🇩🇪 DE-机房-12 2.4MB/s ss
-  - 🇩🇪 DE-机房-13 2.4MB/s ss
-  - 🇳🇱 NL-机房-05 2.4MB/s vmess
-  - 🇩🇪 DE-机房-14 2.4MB/s ss
-  - 🇩🇪 DE-机房-15 2.4MB/s ss
-  - 🇩🇪 DE-机房-16 2.3MB/s vmess
-  - 🇩🇪 DE-机房-17 2.3MB/s ss
-  - 🇳🇱 NL-机房-06 2.3MB/s ss
-  - 🇫🇷 FR-机房-02 2.3MB/s ss
-  - 🇩🇪 DE-机房-18 2.3MB/s ss
-  - 🇩🇪 DE-机房-19 2.3MB/s ss
-  - 🇩🇪 DE-机房-20 2.2MB/s ss
-  - 🇬🇧 GB-机房-03 2.2MB/s ss
-  - 🇫🇷 FR-机房-03 2.2MB/s ss
-  - 🇳🇱 NL-机房-07 2.1MB/s ss
-  - 🇩🇪 DE-机房-21 2.0MB/s ss
-  - 🇩🇪 DE-机房-22 2.0MB/s ss
+  - 🇽🇽 XX-机房-01 3.5MB/s vmess
+  - 🇩🇪 DE-机房-01 2.2MB/s vless
+  - 🇫🇷 FR-机房-01 2.1MB/s vless
 - name: 🏢 机房自动
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
-  proxies: &id001
-  - 🇯🇵 JP-机房-01 3.6MB/s ss
-  - 🇸🇬 SG-机房-01 2.6MB/s vless
-  - 🇬🇧 GB-机房-01 5.4MB/s vless
-  - 🇩🇪 DE-机房-01 5.3MB/s ss
-  - 🇬🇧 GB-机房-02 5.1MB/s vless
-  - 🇩🇪 DE-机房-02 4.9MB/s ss
-  - 🇽🇽 XX-机房-01 4.9MB/s ss
-  - 🇩🇪 DE-机房-03 4.8MB/s ss
-  - 🇳🇱 NL-机房-01 4.6MB/s ss
-  - 🇳🇱 NL-机房-02 3.9MB/s ss
-  - 🇰🇿 KZ-机房-01 3.8MB/s vmess
-  - 🇳🇱 NL-机房-03 3.3MB/s hysteria2
-  - 🇩🇪 DE-机房-04 3.2MB/s vmess
-  - 🇩🇪 DE-机房-05 3.0MB/s vmess
-  - 🇳🇱 NL-机房-04 2.9MB/s hysteria2
-  - 🇩🇪 DE-机房-06 2.8MB/s vmess
-  - 🇩🇪 DE-机房-07 2.8MB/s vmess
-  - 🇩🇪 DE-机房-08 2.7MB/s ss
-  - 🇫🇷 FR-机房-01 2.7MB/s ss
-  - 🇩🇪 DE-机房-09 2.6MB/s vmess
-  - 🇩🇪 DE-机房-10 2.6MB/s ss
-  - 🇩🇪 DE-机房-11 2.6MB/s vmess
-  - 🇩🇪 DE-机房-12 2.4MB/s ss
-  - 🇩🇪 DE-机房-13 2.4MB/s ss
-  - 🇳🇱 NL-机房-05 2.4MB/s vmess
-  - 🇩🇪 DE-机房-14 2.4MB/s ss
-  - 🇩🇪 DE-机房-15 2.4MB/s ss
-  - 🇩🇪 DE-机房-16 2.3MB/s vmess
-  - 🇩🇪 DE-机房-17 2.3MB/s ss
-  - 🇳🇱 NL-机房-06 2.3MB/s ss
-  - 🇫🇷 FR-机房-02 2.3MB/s ss
-  - 🇩🇪 DE-机房-18 2.3MB/s ss
-  - 🇩🇪 DE-机房-19 2.3MB/s ss
-  - 🇩🇪 DE-机房-20 2.2MB/s ss
-  - 🇬🇧 GB-机房-03 2.2MB/s ss
-  - 🇫🇷 FR-机房-03 2.2MB/s ss
-  - 🇳🇱 NL-机房-07 2.1MB/s ss
-  - 🇩🇪 DE-机房-21 2.0MB/s ss
-  - 🇩🇪 DE-机房-22 2.0MB/s ss
+  proxies: &id002
+  - 🇽🇽 XX-机房-01 3.5MB/s vmess
+  - 🇩🇪 DE-机房-01 2.2MB/s vless
+  - 🇫🇷 FR-机房-01 2.1MB/s vless
 - name: 🏡 家宽
   type: select
   proxies:
-  - 🇳🇱 NL-家宽-01 6.5MB/s ss
-  - 🇮🇸 IS-家宽-01 5.8MB/s vmess
-  - 🇳🇱 NL-家宽-02 4.8MB/s ss
-  - 🇳🇱 NL-家宽-03 4.5MB/s ss
-  - 🇳🇱 NL-家宽-04 4.5MB/s ss
-  - 🇳🇱 NL-家宽-05 4.4MB/s ss
-  - 🇳🇱 NL-家宽-06 4.2MB/s ss
-  - 🇳🇱 NL-家宽-07 4.2MB/s ss
-  - 🇳🇱 NL-家宽-08 4.2MB/s ss
-  - 🇳🇱 NL-家宽-09 4.0MB/s ss
-  - 🇳🇱 NL-家宽-10 4.0MB/s vmess
-  - 🇪🇪 EE-家宽-01 3.9MB/s vmess
-  - 🇳🇱 NL-家宽-11 3.9MB/s ss
-  - 🇳🇱 NL-家宽-12 3.9MB/s ss
-  - 🇳🇱 NL-家宽-13 3.9MB/s ss
-  - 🇱🇺 LU-家宽-01 3.8MB/s vmess
-  - 🇲🇩 MD-家宽-01 3.8MB/s vmess
-  - 🇪🇬 EG-家宽-01 3.8MB/s vmess
-  - 🇳🇱 NL-家宽-14 3.8MB/s ss
-  - 🇩🇪 DE-家宽-01 3.8MB/s vmess
-  - 🇫🇷 FR-家宽-01 3.7MB/s vmess
-  - 🇩🇪 DE-家宽-02 3.7MB/s vmess
-  - 🇲🇩 MD-家宽-02 3.7MB/s vmess
-  - 🇪🇪 EE-家宽-02 3.6MB/s vmess
-  - 🇳🇱 NL-家宽-15 3.5MB/s ss
-  - 🇮🇸 IS-家宽-02 3.4MB/s vmess
-  - 🇧🇪 BE-家宽-01 3.3MB/s vmess
-  - 🇳🇱 NL-家宽-16 3.3MB/s ss
-  - 🇱🇹 LT-家宽-01 3.3MB/s vmess
-  - 🇫🇷 FR-家宽-02 3.3MB/s ss
-  - 🇪🇪 EE-家宽-03 3.2MB/s vmess
-  - 🇳🇱 NL-家宽-17 3.2MB/s ss
-  - 🇹🇲 TM-家宽-01 3.1MB/s vmess
-  - 🇳🇱 NL-家宽-18 3.0MB/s ss
-  - 🇱🇹 LT-家宽-02 3.0MB/s vmess
-  - 🇳🇱 NL-家宽-19 3.0MB/s ss
-  - 🇧🇪 BE-家宽-02 3.0MB/s vmess
-  - 🇳🇱 NL-家宽-20 3.0MB/s ss
-  - 🇳🇱 NL-家宽-21 2.9MB/s ss
-  - 🇹🇲 TM-家宽-02 2.9MB/s vmess
+  - 🇹🇯 TJ-家宽-01 3.4MB/s vless
+  - 🇧🇪 BE-家宽-01 2.3MB/s ss
+  - 🇮🇸 IS-家宽-01 2.2MB/s vless
 - name: 🇯🇵 日本
   type: select
-  proxies:
-  - 🇯🇵 JP-机房-01 3.6MB/s ss
+  proxies: *id002
 - name: 🇸🇬 新加坡
   type: select
-  proxies:
-  - 🇸🇬 SG-机房-01 2.6MB/s vless
+  proxies: *id002
 - name: 🚀 手动选择
   type: select
   proxies:
-  - 🇯🇵 JP-机房-01 3.6MB/s ss
-  - 🇸🇬 SG-机房-01 2.6MB/s vless
-  - 🇬🇧 GB-机房-01 5.4MB/s vless
-  - 🇩🇪 DE-机房-01 5.3MB/s ss
-  - 🇬🇧 GB-机房-02 5.1MB/s vless
-  - 🇩🇪 DE-机房-02 4.9MB/s ss
-  - 🇽🇽 XX-机房-01 4.9MB/s ss
-  - 🇩🇪 DE-机房-03 4.8MB/s ss
-  - 🇳🇱 NL-机房-01 4.6MB/s ss
-  - 🇳🇱 NL-机房-02 3.9MB/s ss
-  - 🇰🇿 KZ-机房-01 3.8MB/s vmess
-  - 🇳🇱 NL-机房-03 3.3MB/s hysteria2
-  - 🇩🇪 DE-机房-04 3.2MB/s vmess
-  - 🇩🇪 DE-机房-05 3.0MB/s vmess
-  - 🇳🇱 NL-机房-04 2.9MB/s hysteria2
-  - 🇩🇪 DE-机房-06 2.8MB/s vmess
-  - 🇩🇪 DE-机房-07 2.8MB/s vmess
-  - 🇩🇪 DE-机房-08 2.7MB/s ss
-  - 🇫🇷 FR-机房-01 2.7MB/s ss
-  - 🇩🇪 DE-机房-09 2.6MB/s vmess
-  - 🇩🇪 DE-机房-10 2.6MB/s ss
-  - 🇩🇪 DE-机房-11 2.6MB/s vmess
-  - 🇩🇪 DE-机房-12 2.4MB/s ss
-  - 🇩🇪 DE-机房-13 2.4MB/s ss
-  - 🇳🇱 NL-机房-05 2.4MB/s vmess
-  - 🇩🇪 DE-机房-14 2.4MB/s ss
-  - 🇩🇪 DE-机房-15 2.4MB/s ss
-  - 🇩🇪 DE-机房-16 2.3MB/s vmess
-  - 🇩🇪 DE-机房-17 2.3MB/s ss
-  - 🇳🇱 NL-机房-06 2.3MB/s ss
-  - 🇫🇷 FR-机房-02 2.3MB/s ss
-  - 🇩🇪 DE-机房-18 2.3MB/s ss
-  - 🇩🇪 DE-机房-19 2.3MB/s ss
-  - 🇩🇪 DE-机房-20 2.2MB/s ss
-  - 🇬🇧 GB-机房-03 2.2MB/s ss
-  - 🇫🇷 FR-机房-03 2.2MB/s ss
-  - 🇳🇱 NL-机房-07 2.1MB/s ss
-  - 🇩🇪 DE-机房-21 2.0MB/s ss
-  - 🇩🇪 DE-机房-22 2.0MB/s ss
-  - 🇳🇱 NL-家宽-01 6.5MB/s ss
-  - 🇮🇸 IS-家宽-01 5.8MB/s vmess
-  - 🇳🇱 NL-家宽-02 4.8MB/s ss
-  - 🇳🇱 NL-家宽-03 4.5MB/s ss
-  - 🇳🇱 NL-家宽-04 4.5MB/s ss
-  - 🇳🇱 NL-家宽-05 4.4MB/s ss
-  - 🇳🇱 NL-家宽-06 4.2MB/s ss
-  - 🇳🇱 NL-家宽-07 4.2MB/s ss
-  - 🇳🇱 NL-家宽-08 4.2MB/s ss
-  - 🇳🇱 NL-家宽-09 4.0MB/s ss
-  - 🇳🇱 NL-家宽-10 4.0MB/s vmess
-  - 🇪🇪 EE-家宽-01 3.9MB/s vmess
-  - 🇳🇱 NL-家宽-11 3.9MB/s ss
-  - 🇳🇱 NL-家宽-12 3.9MB/s ss
-  - 🇳🇱 NL-家宽-13 3.9MB/s ss
-  - 🇱🇺 LU-家宽-01 3.8MB/s vmess
-  - 🇲🇩 MD-家宽-01 3.8MB/s vmess
-  - 🇪🇬 EG-家宽-01 3.8MB/s vmess
-  - 🇳🇱 NL-家宽-14 3.8MB/s ss
-  - 🇩🇪 DE-家宽-01 3.8MB/s vmess
-  - 🇫🇷 FR-家宽-01 3.7MB/s vmess
-  - 🇩🇪 DE-家宽-02 3.7MB/s vmess
-  - 🇲🇩 MD-家宽-02 3.7MB/s vmess
-  - 🇪🇪 EE-家宽-02 3.6MB/s vmess
-  - 🇳🇱 NL-家宽-15 3.5MB/s ss
-  - 🇮🇸 IS-家宽-02 3.4MB/s vmess
-  - 🇧🇪 BE-家宽-01 3.3MB/s vmess
-  - 🇳🇱 NL-家宽-16 3.3MB/s ss
-  - 🇱🇹 LT-家宽-01 3.3MB/s vmess
-  - 🇫🇷 FR-家宽-02 3.3MB/s ss
-  - 🇪🇪 EE-家宽-03 3.2MB/s vmess
-  - 🇳🇱 NL-家宽-17 3.2MB/s ss
-  - 🇹🇲 TM-家宽-01 3.1MB/s vmess
-  - 🇳🇱 NL-家宽-18 3.0MB/s ss
-  - 🇱🇹 LT-家宽-02 3.0MB/s vmess
-  - 🇳🇱 NL-家宽-19 3.0MB/s ss
-  - 🇧🇪 BE-家宽-02 3.0MB/s vmess
-  - 🇳🇱 NL-家宽-20 3.0MB/s ss
-  - 🇳🇱 NL-家宽-21 2.9MB/s ss
-  - 🇹🇲 TM-家宽-02 2.9MB/s vmess
-  - 🇳🇱 NL-落地-01 6.5MB/s ss
-  - 🇮🇸 IS-落地-01 5.8MB/s vmess
-  - 🇳🇱 NL-落地-02 4.8MB/s ss
-  - 🇳🇱 NL-落地-03 4.5MB/s ss
-  - 🇳🇱 NL-落地-04 4.5MB/s ss
-  - 🇳🇱 NL-落地-05 4.4MB/s ss
-  - 🇳🇱 NL-落地-06 4.2MB/s ss
-  - 🇳🇱 NL-落地-07 4.2MB/s ss
-  - 🇳🇱 NL-落地-08 4.2MB/s ss
-  - 🇳🇱 NL-落地-09 4.0MB/s ss
-  - 🇳🇱 NL-落地-10 4.0MB/s vmess
-  - 🇪🇪 EE-落地-01 3.9MB/s vmess
-  - 🇳🇱 NL-落地-11 3.9MB/s ss
-  - 🇳🇱 NL-落地-12 3.9MB/s ss
-  - 🇳🇱 NL-落地-13 3.9MB/s ss
-  - 🇱🇺 LU-落地-01 3.8MB/s vmess
-  - 🇲🇩 MD-落地-01 3.8MB/s vmess
-  - 🇪🇬 EG-落地-01 3.8MB/s vmess
-  - 🇳🇱 NL-落地-14 3.8MB/s ss
-  - 🇩🇪 DE-落地-01 3.8MB/s vmess
-  - 🇫🇷 FR-落地-01 3.7MB/s vmess
-  - 🇩🇪 DE-落地-02 3.7MB/s vmess
-  - 🇲🇩 MD-落地-02 3.7MB/s vmess
-  - 🇪🇪 EE-落地-02 3.6MB/s vmess
-  - 🇳🇱 NL-落地-15 3.5MB/s ss
-  - 🇮🇸 IS-落地-02 3.4MB/s vmess
-  - 🇧🇪 BE-落地-01 3.3MB/s vmess
-  - 🇳🇱 NL-落地-16 3.3MB/s ss
-  - 🇱🇹 LT-落地-01 3.3MB/s vmess
-  - 🇫🇷 FR-落地-02 3.3MB/s ss
-  - 🇪🇪 EE-落地-03 3.2MB/s vmess
-  - 🇳🇱 NL-落地-17 3.2MB/s ss
-  - 🇹🇲 TM-落地-01 3.1MB/s vmess
-  - 🇳🇱 NL-落地-18 3.0MB/s ss
-  - 🇱🇹 LT-落地-02 3.0MB/s vmess
-  - 🇳🇱 NL-落地-19 3.0MB/s ss
-  - 🇧🇪 BE-落地-02 3.0MB/s vmess
-  - 🇳🇱 NL-落地-20 3.0MB/s ss
-  - 🇳🇱 NL-落地-21 2.9MB/s ss
-  - 🇹🇲 TM-落地-02 2.9MB/s vmess
+  - 🇽🇽 XX-机房-01 3.5MB/s vmess
+  - 🇩🇪 DE-机房-01 2.2MB/s vless
+  - 🇫🇷 FR-机房-01 2.1MB/s vless
+  - 🇹🇯 TJ-家宽-01 3.4MB/s vless
+  - 🇧🇪 BE-家宽-01 2.3MB/s ss
+  - 🇮🇸 IS-家宽-01 2.2MB/s vless
+  - 🇹🇯 TJ-落地-01 3.4MB/s vless
+  - 🇧🇪 BE-落地-01 2.3MB/s ss
+  - 🇮🇸 IS-落地-01 2.2MB/s vless
 - name: 🌐 CDN自动选择
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
-  proxies: *id001
+  proxies: *id002
 - name: GLOBAL
   type: select
   proxies:
