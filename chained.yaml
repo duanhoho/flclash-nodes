@@ -1,4 +1,4 @@
-# 链式订阅 更新于 2027-01-02 20:38 (Asia/Shanghai)
+# 链式订阅 更新于 2027-01-02 22:10 (Asia/Shanghai)
 # 第一跳荷兰 Altare，第二跳采集节点（荷兰测通 github/google/youtube/muse.ai 且 >2MB/s）机房 56 / 家宽 40
 port: 7890
 socks-port: 7891
@@ -59,125 +59,22 @@ proxies:
     path: /sg-ws-7f3a
     headers:
       Host: alpine-production-d7025997.up.railway.app
-- type: ss
-  server: 68.183.227.236
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-  name: '🇸🇬 SG-机房 4.2MB/s ss #3'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 68.183.235.122
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-  name: '🇸🇬 SG-机房 3.4MB/s ss #4'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 68.183.227.180
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-  name: '🇸🇬 SG-机房 3.4MB/s ss #5'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 129.150.59.74
-  port: 14384
-  cipher: 2022-blake3-aes-256-gcm
-  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
-  udp: true
-  name: '🇸🇬 SG-机房 3.0MB/s ss #6'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: aes-128-gcm
-  udp: true
-  tls: false
-  network: tcp
-  name: '🇽🇽 XX-机房 2.3MB/s vmess #7'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 149.88.107.47
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇸🇬 SG-机房 2.0MB/s ss #8'
-  dialer-proxy: ⭐ 前置-Altare
 - type: http
-  server: 51.159.225.196
-  port: 23856
+  server: 84.17.47.148
+  port: 9002
+  username: 'null'
+  password: None
   tls: true
+  sni: 84.17.47.148
   skip-cert-verify: true
-  name: '🇳🇱 NL-机房 5.2MB/s http #9'
+  name: '🇳🇱 NL-机房 5.6MB/s http #3'
   dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 151.242.31.197
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
   udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇩🇪 DE-机房 4.6MB/s vmess #10'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 82.153.62.144
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇩🇪 DE-机房 4.5MB/s vmess #11'
-  dialer-proxy: ⭐ 前置-Altare
-- cipher: chacha20-ietf-poly1305
-  password: rvwD6ST56X0IqCVxinkkz7
-  port: 22
-  server: 54.36.209.221
-  type: ss
-  name: '🇫🇷 FR-机房 4.5MB/s ss #12'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 64.204.147.242
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇩🇪 DE-机房 4.4MB/s vmess #13'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 45.43.192.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇺🇸 US-机房 4.4MB/s vmess #14'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 57.129.113.16
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  udp: true
-  name: '🇩🇪 DE-机房 4.4MB/s ss #15'
+  name: '🇬🇧 GB-机房 5.4MB/s vless #4'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
   server: 76.9.109.6
@@ -189,74 +86,30 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: '🇺🇸 US-机房 4.4MB/s vmess #16'
+  name: '🇺🇸 US-机房 4.9MB/s vmess #5'
   dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 68.67.199.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- type: vless
+  server: 177.202.94.2
+  port: 443
+  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
   udp: true
   tls: true
   network: tcp
-  servername: xmfhlpy.com
-  name: '🇺🇸 US-机房 4.3MB/s vmess #17'
+  servername: 1.1.1.1
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  name: '🇬🇧 GB-机房 4.7MB/s vless #6'
   dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 38.128.66.106
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
+- type: http
+  server: 84.17.47.150
+  port: 9002
+  username: 'null'
+  password: 'null'
   tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇺🇸 US-机房 4.2MB/s vmess #18'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 76.9.109.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇺🇸 US-机房 4.1MB/s vmess #19'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 151.242.31.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇩🇪 DE-机房 3.9MB/s vmess #20'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 162.211.120.108
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇺🇸 US-机房 3.8MB/s vmess #21'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 95.155.131.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇳🇱 NL-机房 3.8MB/s ss #22'
+  skip-cert-verify: true
+  name: '🇳🇱 NL-机房 4.7MB/s http #7'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
   server: 76.9.109.71
@@ -268,7 +121,94 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: '🇺🇸 US-机房 3.7MB/s vmess #23'
+  name: '🇺🇸 US-机房 4.7MB/s vmess #8'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 79.127.141.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: '🇩🇪 DE-机房 4.6MB/s vmess #9'
+  dialer-proxy: ⭐ 前置-Altare
+- type: http
+  server: 84.17.47.147
+  port: 9002
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+  name: '🇳🇱 NL-机房 4.5MB/s http #10'
+  dialer-proxy: ⭐ 前置-Altare
+- type: http
+  server: 84.17.47.124
+  port: 9002
+  tls: true
+  sni: 84.17.47.124
+  skip-cert-verify: true
+  name: '🇳🇱 NL-机房 4.5MB/s http #11'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 146.70.20.147
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+  name: '🇩🇪 DE-机房 4.2MB/s ss #12'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 151.242.31.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇩🇪 DE-机房 4.2MB/s vmess #13'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 68.67.199.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇺🇸 US-机房 4.1MB/s vmess #14'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 82.38.31.49
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: '🇽🇽 XX-机房 4.1MB/s ss #15'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 82.153.62.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: '🇩🇪 DE-机房 4.1MB/s vmess #16'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 82.38.31.47
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: '🇽🇽 XX-机房 4.0MB/s ss #17'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
   server: 79.137.99.183
@@ -280,10 +220,10 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: '🇫🇷 FR-机房 3.6MB/s vmess #24'
+  name: '🇫🇷 FR-机房 3.7MB/s vmess #18'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
-  server: 64.204.147.125
+  server: 162.211.120.108
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -292,193 +232,7 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: '🇩🇪 DE-机房 3.4MB/s vmess #25'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 66.163.117.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-  udp: true
-  name: '🇬🇧 GB-机房 3.3MB/s ss #26'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 82.153.62.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇩🇪 DE-机房 3.2MB/s vmess #27'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 46.105.222.157
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇽🇽 XX-机房 3.1MB/s vmess #28'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 95.155.131.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇳🇱 NL-机房 3.1MB/s vmess #29'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 169.197.142.68
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇺🇸 US-机房 3.1MB/s vmess #30'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 82.38.31.49
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: '🇽🇽 XX-机房 3.0MB/s ss #31'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 82.153.62.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇩🇪 DE-机房 3.0MB/s ss #32'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 82.38.31.48
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-  name: '🇽🇽 XX-机房 2.9MB/s ss #33'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 64.204.147.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇩🇪 DE-机房 2.9MB/s vmess #34'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 95.177.109.37
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇩🇪 DE-机房 2.9MB/s vmess #35'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 38.91.106.159
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇺🇸 US-机房 2.8MB/s vmess #36'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 95.155.131.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇳🇱 NL-机房 2.7MB/s vmess #37'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 64.204.147.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇩🇪 DE-机房 2.7MB/s ss #38'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 95.177.109.36
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇩🇪 DE-机房 2.7MB/s vmess #39'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 178.83.209.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇨🇭 CH-机房 2.6MB/s ss #40'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 79.127.184.76
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇨🇭 CH-机房 2.5MB/s ss #41'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 64.204.147.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇩🇪 DE-机房 2.5MB/s vmess #42'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 64.204.147.207
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇩🇪 DE-机房 2.4MB/s ss #43'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 151.242.31.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇩🇪 DE-机房 2.4MB/s ss #44'
+  name: '🇺🇸 US-机房 3.7MB/s vmess #19'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
   server: 64.204.147.222
@@ -490,81 +244,130 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: '🇩🇪 DE-机房 2.3MB/s vmess #45'
+  name: '🇩🇪 DE-机房 3.5MB/s vmess #20'
   dialer-proxy: ⭐ 前置-Altare
 - type: ss
-  server: 142.202.51.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 108.181.124.226
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
   udp: true
-  name: '🇬🇧 GB-机房 2.3MB/s ss #46'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 151.242.31.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇩🇪 DE-机房 2.3MB/s ss #47'
-  dialer-proxy: ⭐ 前置-Altare
-- type: hysteria2
-  server: 171.22.183.158
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  udp: true
-  sni: 171.22.183.158
-  name: '🇳🇱 NL-机房 2.3MB/s hysteria2 #48'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 64.204.147.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇩🇪 DE-机房 2.3MB/s ss #49'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 64.204.147.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇩🇪 DE-机房 2.2MB/s ss #50'
+  name: '🇳🇱 NL-机房 3.5MB/s ss #21'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
-  server: 185.176.204.15
-  port: 11371
+  server: 169.197.142.68
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇺🇸 US-机房 3.4MB/s vmess #22'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 151.242.31.80
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   servername: xmfhlpy.com
-  name: '🇩🇪 DE-机房 2.2MB/s vmess #51'
+  name: '🇩🇪 DE-机房 3.4MB/s vmess #23'
   dialer-proxy: ⭐ 前置-Altare
-- type: vless
-  server: 51.158.206.26
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- type: vmess
+  server: 82.153.62.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
-  flow: xtls-rprx-vision
   network: tcp
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: ''
-  name: '🇳🇱 NL-机房 2.2MB/s vless #52'
+  servername: xmfhlpy.com
+  name: '🇩🇪 DE-机房 3.3MB/s vmess #24'
   dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 158.173.134.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: vmess
+  server: 76.9.109.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  name: '🇬🇧 GB-机房 2.2MB/s ss #53'
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇺🇸 US-机房 3.3MB/s vmess #25'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 64.204.147.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: '🇩🇪 DE-机房 3.2MB/s vmess #26'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 95.177.109.36
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: '🇩🇪 DE-机房 3.2MB/s vmess #27'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 45.43.192.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇺🇸 US-机房 3.2MB/s vmess #28'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: '🇽🇽 XX-机房 3.1MB/s vmess #29'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 38.91.106.159
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇺🇸 US-机房 3.1MB/s vmess #30'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 64.204.147.242
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: '🇩🇪 DE-机房 3.1MB/s vmess #31'
   dialer-proxy: ⭐ 前置-Altare
 - type: ss
   server: 64.204.147.153
@@ -572,7 +375,196 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: '🇩🇪 DE-机房 2.2MB/s ss #54'
+  name: '🇩🇪 DE-机房 3.0MB/s ss #32'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 38.128.66.106
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇺🇸 US-机房 3.0MB/s vmess #33'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 54.36.209.221
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: rvwD6ST56X0IqCVxinkkz7
+  udp: true
+  name: '🇫🇷 FR-机房 2.8MB/s ss #34'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 64.204.147.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: '🇩🇪 DE-机房 2.7MB/s vmess #35'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 64.204.147.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇩🇪 DE-机房 2.6MB/s vmess #36'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 82.153.62.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇩🇪 DE-机房 2.6MB/s ss #37'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 82.38.31.48
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: '🇽🇽 XX-机房 2.6MB/s ss #38'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 79.127.184.89
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇨🇭 CH-机房 2.5MB/s ss #39'
+  dialer-proxy: ⭐ 前置-Altare
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.18
+  type: ss
+  name: '🇩🇪 DE-机房 2.5MB/s ss #40'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vless
+  server: 109.176.202.7
+  port: 443
+  uuid: 7f116341-0109-4266-875b-828176e74040
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: id-nl-01.mintrocket.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q
+    short-id: fee1f986a72444db
+  name: '🇩🇪 DE-机房 2.4MB/s vless #41'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 64.204.147.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇩🇪 DE-机房 2.3MB/s ss #42'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 178.83.209.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇨🇭 CH-机房 2.3MB/s ss #43'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 151.242.31.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇩🇪 DE-机房 2.2MB/s ss #44'
+  dialer-proxy: ⭐ 前置-Altare
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 66.163.114.244
+  type: ss
+  udp: true
+  name: '🇺🇸 US-机房 2.2MB/s ss #45'
+  dialer-proxy: ⭐ 前置-Altare
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.134.9
+  type: ss
+  name: '🇬🇧 GB-机房 2.2MB/s ss #46'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 151.242.31.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇩🇪 DE-机房 2.2MB/s ss #47'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 151.242.31.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇩🇪 DE-机房 2.2MB/s ss #48'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 64.204.147.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇩🇪 DE-机房 2.2MB/s ss #49'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 82.153.62.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇩🇪 DE-机房 2.2MB/s ss #50'
+  dialer-proxy: ⭐ 前置-Altare
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.180
+  type: ss
+  name: '🇩🇪 DE-机房 2.2MB/s ss #51'
+  dialer-proxy: ⭐ 前置-Altare
+- alterId: '0'
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 95.155.131.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  name: '🇳🇱 NL-机房 2.1MB/s vmess #52'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇩🇪 DE-机房 2.1MB/s ss #53'
   dialer-proxy: ⭐ 前置-Altare
 - type: ss
   server: 95.155.131.117
@@ -580,7 +572,15 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: '🇳🇱 NL-机房 2.1MB/s ss #55'
+  name: '🇳🇱 NL-机房 2.1MB/s ss #54'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 151.242.31.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  name: '🇩🇪 DE-机房 2.1MB/s ss #55'
   dialer-proxy: ⭐ 前置-Altare
 - type: ss
   server: 64.204.147.198
@@ -590,84 +590,38 @@ proxies:
   udp: true
   name: '🇩🇪 DE-机房 2.1MB/s ss #56'
   dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 151.242.31.99
-  port: 19999
-  cipher: aes-256-gcm
+- type: vless
+  server: 64.204.147.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  name: '🇩🇪 DE-机房 2.0MB/s vless #57'
+  dialer-proxy: ⭐ 前置-Altare
+- cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇩🇪 DE-机房 2.1MB/s ss #57'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 95.155.131.144
   port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: '🇳🇱 NL-机房 2.1MB/s ss #58'
-  dialer-proxy: ⭐ 前置-Altare
-- alterId: 0
-  cipher: auto
-  network: tcp
-  port: 11371
-  server: 178.83.114.96
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: '🇸🇬 SG-家宽 3.7MB/s vmess #59'
-  dialer-proxy: ⭐ 前置-Altare
-- alterId: 0
-  cipher: auto
-  network: tcp
-  port: 11371
-  server: 178.83.114.114
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: '🇸🇬 SG-家宽 3.6MB/s vmess #60'
-  dialer-proxy: ⭐ 前置-Altare
-- alterId: 0
-  cipher: auto
-  network: tcp
-  port: 1270
-  server: 178.83.114.80
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: '🇸🇬 SG-家宽 3.5MB/s vmess #61'
+  server: 82.153.62.54
+  type: ss
+  name: '🇩🇪 DE-机房 2.0MB/s ss #58'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
-  server: 178.83.114.44
-  port: 1270
+  server: 178.83.114.78
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
-  cipher: auto
+  cipher: none
   udp: true
   tls: true
   servername: xmfhlpy.com
-  name: '🇸🇬 SG-家宽 3.3MB/s vmess #62'
-  dialer-proxy: ⭐ 前置-Altare
-- alterId: 0
-  cipher: auto
-  network: tcp
-  port: 11371
-  server: 178.83.114.51
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: '🇸🇬 SG-家宽 3.2MB/s vmess #63'
+  name: '🇸🇬 SG-家宽 4.9MB/s vmess #59'
   dialer-proxy: ⭐ 前置-Altare
 - alterId: 0
   cipher: auto
@@ -680,7 +634,73 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: '🇸🇬 SG-家宽 3.2MB/s vmess #64'
+  name: '🇸🇬 SG-家宽 3.8MB/s vmess #60'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 178.83.114.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇸🇬 SG-家宽 3.5MB/s vmess #61'
+  dialer-proxy: ⭐ 前置-Altare
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 178.83.114.98
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: '🇸🇬 SG-家宽 3.0MB/s vmess #62'
+  dialer-proxy: ⭐ 前置-Altare
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 178.83.114.114
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: '🇸🇬 SG-家宽 2.7MB/s vmess #63'
+  dialer-proxy: ⭐ 前置-Altare
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 178.83.114.80
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: '🇸🇬 SG-家宽 2.6MB/s vmess #64'
+  dialer-proxy: ⭐ 前置-Altare
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.114.61
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇸🇬 SG-家宽 2.5MB/s vless #65'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
   server: 178.83.114.42
@@ -691,106 +711,86 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-  name: '🇸🇬 SG-家宽 3.2MB/s vmess #65'
+  name: '🇸🇬 SG-家宽 2.4MB/s vmess #66'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
-  server: 178.83.114.78
-  port: 11371
+  server: 178.83.114.62
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: none
   udp: true
   tls: true
   servername: xmfhlpy.com
-  name: '🇸🇬 SG-家宽 2.7MB/s vmess #66'
+  name: '🇸🇬 SG-家宽 2.1MB/s vmess #67'
   dialer-proxy: ⭐ 前置-Altare
 - alterId: 0
   cipher: auto
-  network: raw
+  network: tcp
   port: 11371
-  server: 178.83.114.15
+  server: 178.83.114.105
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  name: '🇸🇬 SG-家宽 2.5MB/s vmess #67'
+  name: '🇸🇬 SG-家宽 2.1MB/s vmess #68'
   dialer-proxy: ⭐ 前置-Altare
 - type: ss
-  server: 82.38.31.200
+  server: 82.38.31.205
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  name: '🇳🇱 NL-家宽 6.8MB/s ss #68'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 188.191.111.26
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇧🇪 BE-家宽 6.5MB/s vmess #69'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 38.86.135.183
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇺🇸 US-家宽 6.0MB/s vmess #70'
+  name: '🇳🇱 NL-家宽 6.4MB/s ss #69'
   dialer-proxy: ⭐ 前置-Altare
 - type: ss
-  server: 82.38.31.216
+  server: 82.38.31.206
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  name: '🇳🇱 NL-家宽 5.9MB/s ss #71'
+  name: '🇳🇱 NL-家宽 6.3MB/s ss #70'
   dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 87.83.235.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇪🇬 EG-家宽 5.8MB/s vmess #72'
+- cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.213
+  type: ss
+  name: '🇳🇱 NL-家宽 6.0MB/s ss #71'
   dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 82.152.192.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- type: ss
+  server: 82.38.31.191
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇧🇪 BE-家宽 5.5MB/s vmess #73'
+  name: '🇳🇱 NL-家宽 5.2MB/s ss #72'
   dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 82.152.192.191
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- type: ss
+  server: 82.38.31.194
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇧🇪 BE-家宽 5.3MB/s vmess #74'
+  name: '🇳🇱 NL-家宽 4.9MB/s ss #73'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 82.38.31.189
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: '🇳🇱 NL-家宽 4.6MB/s ss #74'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 82.38.31.179
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: '🇳🇱 NL-家宽 4.3MB/s ss #75'
   dialer-proxy: ⭐ 前置-Altare
 - type: ss
   server: 82.38.31.201
@@ -798,10 +798,18 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  name: '🇳🇱 NL-家宽 5.2MB/s ss #75'
+  name: '🇳🇱 NL-家宽 4.2MB/s ss #76'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 178.83.185.156
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+  name: '🇳🇱 NL-家宽 4.0MB/s ss #77'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
-  server: 178.95.224.8
+  server: 178.92.58.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -810,15 +818,7 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: '🇵🇱 PL-家宽 4.8MB/s vmess #76'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 82.38.31.211
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: '🇳🇱 NL-家宽 4.6MB/s ss #77'
+  name: '🇫🇷 FR-家宽 4.0MB/s vmess #78'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
   server: 176.126.194.8
@@ -830,26 +830,94 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: '🇬🇧 GB-家宽 4.5MB/s vmess #78'
+  name: '🇬🇧 GB-家宽 4.0MB/s vmess #79'
   dialer-proxy: ⭐ 前置-Altare
 - type: ss
-  server: 82.38.31.193
+  server: 82.38.31.184
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  name: '🇳🇱 NL-家宽 4.4MB/s ss #79'
+  name: '🇳🇱 NL-家宽 4.0MB/s ss #80'
   dialer-proxy: ⭐ 前置-Altare
-- type: vless
-  server: 153.70.230.18
-  port: 443
-  uuid: ad2a3c5f-689a-437a-beae-768e96757c3f
+- type: ss
+  server: 82.38.31.180
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: '🇳🇱 NL-家宽 3.9MB/s ss #81'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 188.191.111.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   network: tcp
-  servername: media11139cff.juivert.ir
-  client-fingerprint: firefox
-  name: '🇳🇱 NL-家宽 4.3MB/s vless #80'
+  servername: xmfhlpy.com
+  name: '🇧🇪 BE-家宽 3.9MB/s vmess #82'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 82.152.192.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇧🇪 BE-家宽 3.9MB/s vmess #83'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 82.38.31.202
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: '🇳🇱 NL-家宽 3.8MB/s ss #84'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 82.38.31.220
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: '🇳🇱 NL-家宽 3.8MB/s ss #85'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 217.216.243.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: '🇺🇸 US-家宽 3.8MB/s vmess #86'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 82.38.31.190
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: '🇳🇱 NL-家宽 3.8MB/s ss #87'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇧🇪 BE-家宽 3.7MB/s vmess #88'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
   server: 87.82.206.17
@@ -861,22 +929,11 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: '🇱🇻 LV-家宽 4.3MB/s vmess #81'
+  name: '🇱🇻 LV-家宽 3.7MB/s vmess #89'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
-  server: 147.90.31.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇳🇱 NL-家宽 4.2MB/s vmess #82'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 87.85.245.6
-  port: 11371
+  server: 82.152.192.233
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -884,7 +941,15 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: '🇫🇷 FR-家宽 4.2MB/s vmess #83'
+  name: '🇧🇪 BE-家宽 3.7MB/s vmess #90'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 82.38.31.185
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: '🇳🇱 NL-家宽 3.7MB/s ss #91'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
   server: 188.221.171.17
@@ -896,67 +961,10 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: '🇺🇸 US-家宽 4.1MB/s vmess #84'
+  name: '🇺🇸 US-家宽 3.7MB/s vmess #92'
   dialer-proxy: ⭐ 前置-Altare
 - type: vmess
-  server: 87.86.208.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇱🇹 LT-家宽 4.1MB/s vmess #85'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 82.153.62.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇩🇪 DE-家宽 4.1MB/s vmess #86'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 186.241.190.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇹🇯 TJ-家宽 4.1MB/s vmess #87'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 185.204.92.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇺🇸 US-家宽 4.0MB/s vmess #88'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 158.173.197.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: '🇪🇪 EE-家宽 4.0MB/s vmess #89'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 87.86.210.8
+  server: 178.95.224.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -965,7 +973,51 @@ proxies:
   tls: true
   network: tcp
   servername: xmfhlpy.com
-  name: '🇷🇸 RS-家宽 4.0MB/s vmess #90'
+  name: '🇵🇱 PL-家宽 3.6MB/s vmess #93'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 185.164.175.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇮🇹 IT-家宽 3.6MB/s vmess #94'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 87.83.235.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇪🇬 EG-家宽 3.6MB/s vmess #95'
+  dialer-proxy: ⭐ 前置-Altare
+- type: ss
+  server: 82.38.31.210
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+  name: '🇳🇱 NL-家宽 3.6MB/s ss #96'
+  dialer-proxy: ⭐ 前置-Altare
+- type: vmess
+  server: 82.152.192.108
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+  name: '🇧🇪 BE-家宽 3.6MB/s vmess #97'
   dialer-proxy: ⭐ 前置-Altare
 - type: ss
   server: 82.38.31.203
@@ -973,95 +1025,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-  name: '🇳🇱 NL-家宽 4.0MB/s ss #91'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 217.216.243.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇺🇸 US-家宽 3.9MB/s vmess #92'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vless
-  server: 147.90.31.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: '🇳🇱 NL-家宽 3.9MB/s vless #93'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vless
-  server: 82.23.165.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: '🇳🇱 NL-家宽 3.9MB/s vless #94'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 217.217.212.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  alpn:
-  - h2
-  - http/1.1
-  name: '🇳🇱 NL-家宽 3.8MB/s vmess #95'
-  dialer-proxy: ⭐ 前置-Altare
-- type: ss
-  server: 82.38.31.189
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-  name: '🇳🇱 NL-家宽 3.8MB/s ss #96'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 82.152.192.207
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇧🇪 BE-家宽 3.8MB/s vmess #97'
-  dialer-proxy: ⭐ 前置-Altare
-- type: vmess
-  server: 212.60.154.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: tcp
-  servername: xmfhlpy.com
-  name: '🇹🇲 TM-家宽 3.8MB/s vmess #98'
+  name: '🇳🇱 NL-家宽 3.5MB/s ss #98'
   dialer-proxy: ⭐ 前置-Altare
 proxy-groups:
 - name: 🚀 节点选择
@@ -1083,102 +1047,102 @@ proxy-groups:
 - name: 🌐 全局
   type: select
   proxies:
-  - '🇸🇬 SG-机房 4.2MB/s ss #3'
-  - '🇸🇬 SG-机房 3.4MB/s ss #4'
-  - '🇸🇬 SG-机房 3.4MB/s ss #5'
-  - '🇸🇬 SG-机房 3.0MB/s ss #6'
-  - '🇽🇽 XX-机房 2.3MB/s vmess #7'
-  - '🇸🇬 SG-机房 2.0MB/s ss #8'
-  - '🇳🇱 NL-机房 5.2MB/s http #9'
-  - '🇩🇪 DE-机房 4.6MB/s vmess #10'
-  - '🇩🇪 DE-机房 4.5MB/s vmess #11'
-  - '🇫🇷 FR-机房 4.5MB/s ss #12'
-  - '🇩🇪 DE-机房 4.4MB/s vmess #13'
-  - '🇺🇸 US-机房 4.4MB/s vmess #14'
-  - '🇩🇪 DE-机房 4.4MB/s ss #15'
-  - '🇺🇸 US-机房 4.4MB/s vmess #16'
-  - '🇺🇸 US-机房 4.3MB/s vmess #17'
-  - '🇺🇸 US-机房 4.2MB/s vmess #18'
-  - '🇺🇸 US-机房 4.1MB/s vmess #19'
-  - '🇩🇪 DE-机房 3.9MB/s vmess #20'
-  - '🇺🇸 US-机房 3.8MB/s vmess #21'
-  - '🇳🇱 NL-机房 3.8MB/s ss #22'
-  - '🇺🇸 US-机房 3.7MB/s vmess #23'
-  - '🇫🇷 FR-机房 3.6MB/s vmess #24'
-  - '🇩🇪 DE-机房 3.4MB/s vmess #25'
-  - '🇬🇧 GB-机房 3.3MB/s ss #26'
+  - '🇳🇱 NL-机房 5.6MB/s http #3'
+  - '🇬🇧 GB-机房 5.4MB/s vless #4'
+  - '🇺🇸 US-机房 4.9MB/s vmess #5'
+  - '🇬🇧 GB-机房 4.7MB/s vless #6'
+  - '🇳🇱 NL-机房 4.7MB/s http #7'
+  - '🇺🇸 US-机房 4.7MB/s vmess #8'
+  - '🇩🇪 DE-机房 4.6MB/s vmess #9'
+  - '🇳🇱 NL-机房 4.5MB/s http #10'
+  - '🇳🇱 NL-机房 4.5MB/s http #11'
+  - '🇩🇪 DE-机房 4.2MB/s ss #12'
+  - '🇩🇪 DE-机房 4.2MB/s vmess #13'
+  - '🇺🇸 US-机房 4.1MB/s vmess #14'
+  - '🇽🇽 XX-机房 4.1MB/s ss #15'
+  - '🇩🇪 DE-机房 4.1MB/s vmess #16'
+  - '🇽🇽 XX-机房 4.0MB/s ss #17'
+  - '🇫🇷 FR-机房 3.7MB/s vmess #18'
+  - '🇺🇸 US-机房 3.7MB/s vmess #19'
+  - '🇩🇪 DE-机房 3.5MB/s vmess #20'
+  - '🇳🇱 NL-机房 3.5MB/s ss #21'
+  - '🇺🇸 US-机房 3.4MB/s vmess #22'
+  - '🇩🇪 DE-机房 3.4MB/s vmess #23'
+  - '🇩🇪 DE-机房 3.3MB/s vmess #24'
+  - '🇺🇸 US-机房 3.3MB/s vmess #25'
+  - '🇩🇪 DE-机房 3.2MB/s vmess #26'
   - '🇩🇪 DE-机房 3.2MB/s vmess #27'
-  - '🇽🇽 XX-机房 3.1MB/s vmess #28'
-  - '🇳🇱 NL-机房 3.1MB/s vmess #29'
+  - '🇺🇸 US-机房 3.2MB/s vmess #28'
+  - '🇽🇽 XX-机房 3.1MB/s vmess #29'
   - '🇺🇸 US-机房 3.1MB/s vmess #30'
-  - '🇽🇽 XX-机房 3.0MB/s ss #31'
+  - '🇩🇪 DE-机房 3.1MB/s vmess #31'
   - '🇩🇪 DE-机房 3.0MB/s ss #32'
-  - '🇽🇽 XX-机房 2.9MB/s ss #33'
-  - '🇩🇪 DE-机房 2.9MB/s vmess #34'
-  - '🇩🇪 DE-机房 2.9MB/s vmess #35'
-  - '🇺🇸 US-机房 2.8MB/s vmess #36'
-  - '🇳🇱 NL-机房 2.7MB/s vmess #37'
-  - '🇩🇪 DE-机房 2.7MB/s ss #38'
-  - '🇩🇪 DE-机房 2.7MB/s vmess #39'
-  - '🇨🇭 CH-机房 2.6MB/s ss #40'
-  - '🇨🇭 CH-机房 2.5MB/s ss #41'
-  - '🇩🇪 DE-机房 2.5MB/s vmess #42'
-  - '🇩🇪 DE-机房 2.4MB/s ss #43'
-  - '🇩🇪 DE-机房 2.4MB/s ss #44'
-  - '🇩🇪 DE-机房 2.3MB/s vmess #45'
-  - '🇬🇧 GB-机房 2.3MB/s ss #46'
-  - '🇩🇪 DE-机房 2.3MB/s ss #47'
-  - '🇳🇱 NL-机房 2.3MB/s hysteria2 #48'
-  - '🇩🇪 DE-机房 2.3MB/s ss #49'
+  - '🇺🇸 US-机房 3.0MB/s vmess #33'
+  - '🇫🇷 FR-机房 2.8MB/s ss #34'
+  - '🇩🇪 DE-机房 2.7MB/s vmess #35'
+  - '🇩🇪 DE-机房 2.6MB/s vmess #36'
+  - '🇩🇪 DE-机房 2.6MB/s ss #37'
+  - '🇽🇽 XX-机房 2.6MB/s ss #38'
+  - '🇨🇭 CH-机房 2.5MB/s ss #39'
+  - '🇩🇪 DE-机房 2.5MB/s ss #40'
+  - '🇩🇪 DE-机房 2.4MB/s vless #41'
+  - '🇩🇪 DE-机房 2.3MB/s ss #42'
+  - '🇨🇭 CH-机房 2.3MB/s ss #43'
+  - '🇩🇪 DE-机房 2.2MB/s ss #44'
+  - '🇺🇸 US-机房 2.2MB/s ss #45'
+  - '🇬🇧 GB-机房 2.2MB/s ss #46'
+  - '🇩🇪 DE-机房 2.2MB/s ss #47'
+  - '🇩🇪 DE-机房 2.2MB/s ss #48'
+  - '🇩🇪 DE-机房 2.2MB/s ss #49'
   - '🇩🇪 DE-机房 2.2MB/s ss #50'
-  - '🇩🇪 DE-机房 2.2MB/s vmess #51'
-  - '🇳🇱 NL-机房 2.2MB/s vless #52'
-  - '🇬🇧 GB-机房 2.2MB/s ss #53'
-  - '🇩🇪 DE-机房 2.2MB/s ss #54'
-  - '🇳🇱 NL-机房 2.1MB/s ss #55'
+  - '🇩🇪 DE-机房 2.2MB/s ss #51'
+  - '🇳🇱 NL-机房 2.1MB/s vmess #52'
+  - '🇩🇪 DE-机房 2.1MB/s ss #53'
+  - '🇳🇱 NL-机房 2.1MB/s ss #54'
+  - '🇩🇪 DE-机房 2.1MB/s ss #55'
   - '🇩🇪 DE-机房 2.1MB/s ss #56'
-  - '🇩🇪 DE-机房 2.1MB/s ss #57'
-  - '🇳🇱 NL-机房 2.1MB/s ss #58'
-  - '🇸🇬 SG-家宽 3.7MB/s vmess #59'
-  - '🇸🇬 SG-家宽 3.6MB/s vmess #60'
+  - '🇩🇪 DE-机房 2.0MB/s vless #57'
+  - '🇩🇪 DE-机房 2.0MB/s ss #58'
+  - '🇸🇬 SG-家宽 4.9MB/s vmess #59'
+  - '🇸🇬 SG-家宽 3.8MB/s vmess #60'
   - '🇸🇬 SG-家宽 3.5MB/s vmess #61'
-  - '🇸🇬 SG-家宽 3.3MB/s vmess #62'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #63'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #64'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #65'
-  - '🇸🇬 SG-家宽 2.7MB/s vmess #66'
-  - '🇸🇬 SG-家宽 2.5MB/s vmess #67'
-  - '🇳🇱 NL-家宽 6.8MB/s ss #68'
-  - '🇧🇪 BE-家宽 6.5MB/s vmess #69'
-  - '🇺🇸 US-家宽 6.0MB/s vmess #70'
-  - '🇳🇱 NL-家宽 5.9MB/s ss #71'
-  - '🇪🇬 EG-家宽 5.8MB/s vmess #72'
-  - '🇧🇪 BE-家宽 5.5MB/s vmess #73'
-  - '🇧🇪 BE-家宽 5.3MB/s vmess #74'
-  - '🇳🇱 NL-家宽 5.2MB/s ss #75'
-  - '🇵🇱 PL-家宽 4.8MB/s vmess #76'
-  - '🇳🇱 NL-家宽 4.6MB/s ss #77'
-  - '🇬🇧 GB-家宽 4.5MB/s vmess #78'
-  - '🇳🇱 NL-家宽 4.4MB/s ss #79'
-  - '🇳🇱 NL-家宽 4.3MB/s vless #80'
-  - '🇱🇻 LV-家宽 4.3MB/s vmess #81'
-  - '🇳🇱 NL-家宽 4.2MB/s vmess #82'
-  - '🇫🇷 FR-家宽 4.2MB/s vmess #83'
-  - '🇺🇸 US-家宽 4.1MB/s vmess #84'
-  - '🇱🇹 LT-家宽 4.1MB/s vmess #85'
-  - '🇩🇪 DE-家宽 4.1MB/s vmess #86'
-  - '🇹🇯 TJ-家宽 4.1MB/s vmess #87'
-  - '🇺🇸 US-家宽 4.0MB/s vmess #88'
-  - '🇪🇪 EE-家宽 4.0MB/s vmess #89'
-  - '🇷🇸 RS-家宽 4.0MB/s vmess #90'
-  - '🇳🇱 NL-家宽 4.0MB/s ss #91'
-  - '🇺🇸 US-家宽 3.9MB/s vmess #92'
-  - '🇳🇱 NL-家宽 3.9MB/s vless #93'
-  - '🇳🇱 NL-家宽 3.9MB/s vless #94'
-  - '🇳🇱 NL-家宽 3.8MB/s vmess #95'
-  - '🇳🇱 NL-家宽 3.8MB/s ss #96'
-  - '🇧🇪 BE-家宽 3.8MB/s vmess #97'
-  - '🇹🇲 TM-家宽 3.8MB/s vmess #98'
+  - '🇸🇬 SG-家宽 3.0MB/s vmess #62'
+  - '🇸🇬 SG-家宽 2.7MB/s vmess #63'
+  - '🇸🇬 SG-家宽 2.6MB/s vmess #64'
+  - '🇸🇬 SG-家宽 2.5MB/s vless #65'
+  - '🇸🇬 SG-家宽 2.4MB/s vmess #66'
+  - '🇸🇬 SG-家宽 2.1MB/s vmess #67'
+  - '🇸🇬 SG-家宽 2.1MB/s vmess #68'
+  - '🇳🇱 NL-家宽 6.4MB/s ss #69'
+  - '🇳🇱 NL-家宽 6.3MB/s ss #70'
+  - '🇳🇱 NL-家宽 6.0MB/s ss #71'
+  - '🇳🇱 NL-家宽 5.2MB/s ss #72'
+  - '🇳🇱 NL-家宽 4.9MB/s ss #73'
+  - '🇳🇱 NL-家宽 4.6MB/s ss #74'
+  - '🇳🇱 NL-家宽 4.3MB/s ss #75'
+  - '🇳🇱 NL-家宽 4.2MB/s ss #76'
+  - '🇳🇱 NL-家宽 4.0MB/s ss #77'
+  - '🇫🇷 FR-家宽 4.0MB/s vmess #78'
+  - '🇬🇧 GB-家宽 4.0MB/s vmess #79'
+  - '🇳🇱 NL-家宽 4.0MB/s ss #80'
+  - '🇳🇱 NL-家宽 3.9MB/s ss #81'
+  - '🇧🇪 BE-家宽 3.9MB/s vmess #82'
+  - '🇧🇪 BE-家宽 3.9MB/s vmess #83'
+  - '🇳🇱 NL-家宽 3.8MB/s ss #84'
+  - '🇳🇱 NL-家宽 3.8MB/s ss #85'
+  - '🇺🇸 US-家宽 3.8MB/s vmess #86'
+  - '🇳🇱 NL-家宽 3.8MB/s ss #87'
+  - '🇧🇪 BE-家宽 3.7MB/s vmess #88'
+  - '🇱🇻 LV-家宽 3.7MB/s vmess #89'
+  - '🇧🇪 BE-家宽 3.7MB/s vmess #90'
+  - '🇳🇱 NL-家宽 3.7MB/s ss #91'
+  - '🇺🇸 US-家宽 3.7MB/s vmess #92'
+  - '🇵🇱 PL-家宽 3.6MB/s vmess #93'
+  - '🇮🇹 IT-家宽 3.6MB/s vmess #94'
+  - '🇪🇬 EG-家宽 3.6MB/s vmess #95'
+  - '🇳🇱 NL-家宽 3.6MB/s ss #96'
+  - '🇧🇪 BE-家宽 3.6MB/s vmess #97'
+  - '🇳🇱 NL-家宽 3.5MB/s ss #98'
   - Altare-Hy2
   - Altare-VLESS
   - Railway-SG-VLESS
@@ -1189,207 +1153,207 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies: &id003
-  - '🇸🇬 SG-机房 4.2MB/s ss #3'
-  - '🇸🇬 SG-机房 3.4MB/s ss #4'
-  - '🇸🇬 SG-机房 3.4MB/s ss #5'
-  - '🇸🇬 SG-机房 3.0MB/s ss #6'
-  - '🇽🇽 XX-机房 2.3MB/s vmess #7'
-  - '🇸🇬 SG-机房 2.0MB/s ss #8'
-  - '🇳🇱 NL-机房 5.2MB/s http #9'
-  - '🇩🇪 DE-机房 4.6MB/s vmess #10'
-  - '🇩🇪 DE-机房 4.5MB/s vmess #11'
-  - '🇫🇷 FR-机房 4.5MB/s ss #12'
-  - '🇩🇪 DE-机房 4.4MB/s vmess #13'
-  - '🇺🇸 US-机房 4.4MB/s vmess #14'
-  - '🇩🇪 DE-机房 4.4MB/s ss #15'
-  - '🇺🇸 US-机房 4.4MB/s vmess #16'
-  - '🇺🇸 US-机房 4.3MB/s vmess #17'
-  - '🇺🇸 US-机房 4.2MB/s vmess #18'
-  - '🇺🇸 US-机房 4.1MB/s vmess #19'
-  - '🇩🇪 DE-机房 3.9MB/s vmess #20'
-  - '🇺🇸 US-机房 3.8MB/s vmess #21'
-  - '🇳🇱 NL-机房 3.8MB/s ss #22'
-  - '🇺🇸 US-机房 3.7MB/s vmess #23'
-  - '🇫🇷 FR-机房 3.6MB/s vmess #24'
-  - '🇩🇪 DE-机房 3.4MB/s vmess #25'
-  - '🇬🇧 GB-机房 3.3MB/s ss #26'
+  - '🇳🇱 NL-机房 5.6MB/s http #3'
+  - '🇬🇧 GB-机房 5.4MB/s vless #4'
+  - '🇺🇸 US-机房 4.9MB/s vmess #5'
+  - '🇬🇧 GB-机房 4.7MB/s vless #6'
+  - '🇳🇱 NL-机房 4.7MB/s http #7'
+  - '🇺🇸 US-机房 4.7MB/s vmess #8'
+  - '🇩🇪 DE-机房 4.6MB/s vmess #9'
+  - '🇳🇱 NL-机房 4.5MB/s http #10'
+  - '🇳🇱 NL-机房 4.5MB/s http #11'
+  - '🇩🇪 DE-机房 4.2MB/s ss #12'
+  - '🇩🇪 DE-机房 4.2MB/s vmess #13'
+  - '🇺🇸 US-机房 4.1MB/s vmess #14'
+  - '🇽🇽 XX-机房 4.1MB/s ss #15'
+  - '🇩🇪 DE-机房 4.1MB/s vmess #16'
+  - '🇽🇽 XX-机房 4.0MB/s ss #17'
+  - '🇫🇷 FR-机房 3.7MB/s vmess #18'
+  - '🇺🇸 US-机房 3.7MB/s vmess #19'
+  - '🇩🇪 DE-机房 3.5MB/s vmess #20'
+  - '🇳🇱 NL-机房 3.5MB/s ss #21'
+  - '🇺🇸 US-机房 3.4MB/s vmess #22'
+  - '🇩🇪 DE-机房 3.4MB/s vmess #23'
+  - '🇩🇪 DE-机房 3.3MB/s vmess #24'
+  - '🇺🇸 US-机房 3.3MB/s vmess #25'
+  - '🇩🇪 DE-机房 3.2MB/s vmess #26'
   - '🇩🇪 DE-机房 3.2MB/s vmess #27'
-  - '🇽🇽 XX-机房 3.1MB/s vmess #28'
-  - '🇳🇱 NL-机房 3.1MB/s vmess #29'
+  - '🇺🇸 US-机房 3.2MB/s vmess #28'
+  - '🇽🇽 XX-机房 3.1MB/s vmess #29'
   - '🇺🇸 US-机房 3.1MB/s vmess #30'
-  - '🇽🇽 XX-机房 3.0MB/s ss #31'
+  - '🇩🇪 DE-机房 3.1MB/s vmess #31'
   - '🇩🇪 DE-机房 3.0MB/s ss #32'
-  - '🇽🇽 XX-机房 2.9MB/s ss #33'
-  - '🇩🇪 DE-机房 2.9MB/s vmess #34'
-  - '🇩🇪 DE-机房 2.9MB/s vmess #35'
-  - '🇺🇸 US-机房 2.8MB/s vmess #36'
-  - '🇳🇱 NL-机房 2.7MB/s vmess #37'
-  - '🇩🇪 DE-机房 2.7MB/s ss #38'
-  - '🇩🇪 DE-机房 2.7MB/s vmess #39'
-  - '🇨🇭 CH-机房 2.6MB/s ss #40'
-  - '🇨🇭 CH-机房 2.5MB/s ss #41'
-  - '🇩🇪 DE-机房 2.5MB/s vmess #42'
-  - '🇩🇪 DE-机房 2.4MB/s ss #43'
-  - '🇩🇪 DE-机房 2.4MB/s ss #44'
-  - '🇩🇪 DE-机房 2.3MB/s vmess #45'
-  - '🇬🇧 GB-机房 2.3MB/s ss #46'
-  - '🇩🇪 DE-机房 2.3MB/s ss #47'
-  - '🇳🇱 NL-机房 2.3MB/s hysteria2 #48'
-  - '🇩🇪 DE-机房 2.3MB/s ss #49'
+  - '🇺🇸 US-机房 3.0MB/s vmess #33'
+  - '🇫🇷 FR-机房 2.8MB/s ss #34'
+  - '🇩🇪 DE-机房 2.7MB/s vmess #35'
+  - '🇩🇪 DE-机房 2.6MB/s vmess #36'
+  - '🇩🇪 DE-机房 2.6MB/s ss #37'
+  - '🇽🇽 XX-机房 2.6MB/s ss #38'
+  - '🇨🇭 CH-机房 2.5MB/s ss #39'
+  - '🇩🇪 DE-机房 2.5MB/s ss #40'
+  - '🇩🇪 DE-机房 2.4MB/s vless #41'
+  - '🇩🇪 DE-机房 2.3MB/s ss #42'
+  - '🇨🇭 CH-机房 2.3MB/s ss #43'
+  - '🇩🇪 DE-机房 2.2MB/s ss #44'
+  - '🇺🇸 US-机房 2.2MB/s ss #45'
+  - '🇬🇧 GB-机房 2.2MB/s ss #46'
+  - '🇩🇪 DE-机房 2.2MB/s ss #47'
+  - '🇩🇪 DE-机房 2.2MB/s ss #48'
+  - '🇩🇪 DE-机房 2.2MB/s ss #49'
   - '🇩🇪 DE-机房 2.2MB/s ss #50'
-  - '🇩🇪 DE-机房 2.2MB/s vmess #51'
-  - '🇳🇱 NL-机房 2.2MB/s vless #52'
-  - '🇬🇧 GB-机房 2.2MB/s ss #53'
-  - '🇩🇪 DE-机房 2.2MB/s ss #54'
-  - '🇳🇱 NL-机房 2.1MB/s ss #55'
+  - '🇩🇪 DE-机房 2.2MB/s ss #51'
+  - '🇳🇱 NL-机房 2.1MB/s vmess #52'
+  - '🇩🇪 DE-机房 2.1MB/s ss #53'
+  - '🇳🇱 NL-机房 2.1MB/s ss #54'
+  - '🇩🇪 DE-机房 2.1MB/s ss #55'
   - '🇩🇪 DE-机房 2.1MB/s ss #56'
-  - '🇩🇪 DE-机房 2.1MB/s ss #57'
-  - '🇳🇱 NL-机房 2.1MB/s ss #58'
-  - '🇸🇬 SG-家宽 3.7MB/s vmess #59'
-  - '🇸🇬 SG-家宽 3.6MB/s vmess #60'
+  - '🇩🇪 DE-机房 2.0MB/s vless #57'
+  - '🇩🇪 DE-机房 2.0MB/s ss #58'
+  - '🇸🇬 SG-家宽 4.9MB/s vmess #59'
+  - '🇸🇬 SG-家宽 3.8MB/s vmess #60'
   - '🇸🇬 SG-家宽 3.5MB/s vmess #61'
-  - '🇸🇬 SG-家宽 3.3MB/s vmess #62'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #63'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #64'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #65'
-  - '🇸🇬 SG-家宽 2.7MB/s vmess #66'
-  - '🇸🇬 SG-家宽 2.5MB/s vmess #67'
-  - '🇳🇱 NL-家宽 6.8MB/s ss #68'
-  - '🇧🇪 BE-家宽 6.5MB/s vmess #69'
-  - '🇺🇸 US-家宽 6.0MB/s vmess #70'
-  - '🇳🇱 NL-家宽 5.9MB/s ss #71'
-  - '🇪🇬 EG-家宽 5.8MB/s vmess #72'
-  - '🇧🇪 BE-家宽 5.5MB/s vmess #73'
-  - '🇧🇪 BE-家宽 5.3MB/s vmess #74'
-  - '🇳🇱 NL-家宽 5.2MB/s ss #75'
-  - '🇵🇱 PL-家宽 4.8MB/s vmess #76'
-  - '🇳🇱 NL-家宽 4.6MB/s ss #77'
-  - '🇬🇧 GB-家宽 4.5MB/s vmess #78'
-  - '🇳🇱 NL-家宽 4.4MB/s ss #79'
-  - '🇳🇱 NL-家宽 4.3MB/s vless #80'
-  - '🇱🇻 LV-家宽 4.3MB/s vmess #81'
-  - '🇳🇱 NL-家宽 4.2MB/s vmess #82'
-  - '🇫🇷 FR-家宽 4.2MB/s vmess #83'
-  - '🇺🇸 US-家宽 4.1MB/s vmess #84'
-  - '🇱🇹 LT-家宽 4.1MB/s vmess #85'
-  - '🇩🇪 DE-家宽 4.1MB/s vmess #86'
-  - '🇹🇯 TJ-家宽 4.1MB/s vmess #87'
-  - '🇺🇸 US-家宽 4.0MB/s vmess #88'
-  - '🇪🇪 EE-家宽 4.0MB/s vmess #89'
-  - '🇷🇸 RS-家宽 4.0MB/s vmess #90'
-  - '🇳🇱 NL-家宽 4.0MB/s ss #91'
-  - '🇺🇸 US-家宽 3.9MB/s vmess #92'
-  - '🇳🇱 NL-家宽 3.9MB/s vless #93'
-  - '🇳🇱 NL-家宽 3.9MB/s vless #94'
-  - '🇳🇱 NL-家宽 3.8MB/s vmess #95'
-  - '🇳🇱 NL-家宽 3.8MB/s ss #96'
-  - '🇧🇪 BE-家宽 3.8MB/s vmess #97'
-  - '🇹🇲 TM-家宽 3.8MB/s vmess #98'
+  - '🇸🇬 SG-家宽 3.0MB/s vmess #62'
+  - '🇸🇬 SG-家宽 2.7MB/s vmess #63'
+  - '🇸🇬 SG-家宽 2.6MB/s vmess #64'
+  - '🇸🇬 SG-家宽 2.5MB/s vless #65'
+  - '🇸🇬 SG-家宽 2.4MB/s vmess #66'
+  - '🇸🇬 SG-家宽 2.1MB/s vmess #67'
+  - '🇸🇬 SG-家宽 2.1MB/s vmess #68'
+  - '🇳🇱 NL-家宽 6.4MB/s ss #69'
+  - '🇳🇱 NL-家宽 6.3MB/s ss #70'
+  - '🇳🇱 NL-家宽 6.0MB/s ss #71'
+  - '🇳🇱 NL-家宽 5.2MB/s ss #72'
+  - '🇳🇱 NL-家宽 4.9MB/s ss #73'
+  - '🇳🇱 NL-家宽 4.6MB/s ss #74'
+  - '🇳🇱 NL-家宽 4.3MB/s ss #75'
+  - '🇳🇱 NL-家宽 4.2MB/s ss #76'
+  - '🇳🇱 NL-家宽 4.0MB/s ss #77'
+  - '🇫🇷 FR-家宽 4.0MB/s vmess #78'
+  - '🇬🇧 GB-家宽 4.0MB/s vmess #79'
+  - '🇳🇱 NL-家宽 4.0MB/s ss #80'
+  - '🇳🇱 NL-家宽 3.9MB/s ss #81'
+  - '🇧🇪 BE-家宽 3.9MB/s vmess #82'
+  - '🇧🇪 BE-家宽 3.9MB/s vmess #83'
+  - '🇳🇱 NL-家宽 3.8MB/s ss #84'
+  - '🇳🇱 NL-家宽 3.8MB/s ss #85'
+  - '🇺🇸 US-家宽 3.8MB/s vmess #86'
+  - '🇳🇱 NL-家宽 3.8MB/s ss #87'
+  - '🇧🇪 BE-家宽 3.7MB/s vmess #88'
+  - '🇱🇻 LV-家宽 3.7MB/s vmess #89'
+  - '🇧🇪 BE-家宽 3.7MB/s vmess #90'
+  - '🇳🇱 NL-家宽 3.7MB/s ss #91'
+  - '🇺🇸 US-家宽 3.7MB/s vmess #92'
+  - '🇵🇱 PL-家宽 3.6MB/s vmess #93'
+  - '🇮🇹 IT-家宽 3.6MB/s vmess #94'
+  - '🇪🇬 EG-家宽 3.6MB/s vmess #95'
+  - '🇳🇱 NL-家宽 3.6MB/s ss #96'
+  - '🇧🇪 BE-家宽 3.6MB/s vmess #97'
+  - '🇳🇱 NL-家宽 3.5MB/s ss #98'
 - name: 🏠 落地选择
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
   proxies: &id002
-  - '🇸🇬 SG-家宽 3.7MB/s vmess #59'
-  - '🇸🇬 SG-家宽 3.6MB/s vmess #60'
+  - '🇸🇬 SG-家宽 4.9MB/s vmess #59'
+  - '🇸🇬 SG-家宽 3.8MB/s vmess #60'
   - '🇸🇬 SG-家宽 3.5MB/s vmess #61'
-  - '🇸🇬 SG-家宽 3.3MB/s vmess #62'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #63'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #64'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #65'
-  - '🇸🇬 SG-家宽 2.7MB/s vmess #66'
-  - '🇸🇬 SG-家宽 2.5MB/s vmess #67'
-  - '🇳🇱 NL-家宽 6.8MB/s ss #68'
-  - '🇧🇪 BE-家宽 6.5MB/s vmess #69'
-  - '🇺🇸 US-家宽 6.0MB/s vmess #70'
-  - '🇳🇱 NL-家宽 5.9MB/s ss #71'
-  - '🇪🇬 EG-家宽 5.8MB/s vmess #72'
-  - '🇧🇪 BE-家宽 5.5MB/s vmess #73'
-  - '🇧🇪 BE-家宽 5.3MB/s vmess #74'
-  - '🇳🇱 NL-家宽 5.2MB/s ss #75'
-  - '🇵🇱 PL-家宽 4.8MB/s vmess #76'
-  - '🇳🇱 NL-家宽 4.6MB/s ss #77'
-  - '🇬🇧 GB-家宽 4.5MB/s vmess #78'
-  - '🇳🇱 NL-家宽 4.4MB/s ss #79'
-  - '🇳🇱 NL-家宽 4.3MB/s vless #80'
-  - '🇱🇻 LV-家宽 4.3MB/s vmess #81'
-  - '🇳🇱 NL-家宽 4.2MB/s vmess #82'
-  - '🇫🇷 FR-家宽 4.2MB/s vmess #83'
-  - '🇺🇸 US-家宽 4.1MB/s vmess #84'
-  - '🇱🇹 LT-家宽 4.1MB/s vmess #85'
-  - '🇩🇪 DE-家宽 4.1MB/s vmess #86'
-  - '🇹🇯 TJ-家宽 4.1MB/s vmess #87'
-  - '🇺🇸 US-家宽 4.0MB/s vmess #88'
-  - '🇪🇪 EE-家宽 4.0MB/s vmess #89'
-  - '🇷🇸 RS-家宽 4.0MB/s vmess #90'
-  - '🇳🇱 NL-家宽 4.0MB/s ss #91'
-  - '🇺🇸 US-家宽 3.9MB/s vmess #92'
-  - '🇳🇱 NL-家宽 3.9MB/s vless #93'
-  - '🇳🇱 NL-家宽 3.9MB/s vless #94'
-  - '🇳🇱 NL-家宽 3.8MB/s vmess #95'
-  - '🇳🇱 NL-家宽 3.8MB/s ss #96'
-  - '🇧🇪 BE-家宽 3.8MB/s vmess #97'
-  - '🇹🇲 TM-家宽 3.8MB/s vmess #98'
+  - '🇸🇬 SG-家宽 3.0MB/s vmess #62'
+  - '🇸🇬 SG-家宽 2.7MB/s vmess #63'
+  - '🇸🇬 SG-家宽 2.6MB/s vmess #64'
+  - '🇸🇬 SG-家宽 2.5MB/s vless #65'
+  - '🇸🇬 SG-家宽 2.4MB/s vmess #66'
+  - '🇸🇬 SG-家宽 2.1MB/s vmess #67'
+  - '🇸🇬 SG-家宽 2.1MB/s vmess #68'
+  - '🇳🇱 NL-家宽 6.4MB/s ss #69'
+  - '🇳🇱 NL-家宽 6.3MB/s ss #70'
+  - '🇳🇱 NL-家宽 6.0MB/s ss #71'
+  - '🇳🇱 NL-家宽 5.2MB/s ss #72'
+  - '🇳🇱 NL-家宽 4.9MB/s ss #73'
+  - '🇳🇱 NL-家宽 4.6MB/s ss #74'
+  - '🇳🇱 NL-家宽 4.3MB/s ss #75'
+  - '🇳🇱 NL-家宽 4.2MB/s ss #76'
+  - '🇳🇱 NL-家宽 4.0MB/s ss #77'
+  - '🇫🇷 FR-家宽 4.0MB/s vmess #78'
+  - '🇬🇧 GB-家宽 4.0MB/s vmess #79'
+  - '🇳🇱 NL-家宽 4.0MB/s ss #80'
+  - '🇳🇱 NL-家宽 3.9MB/s ss #81'
+  - '🇧🇪 BE-家宽 3.9MB/s vmess #82'
+  - '🇧🇪 BE-家宽 3.9MB/s vmess #83'
+  - '🇳🇱 NL-家宽 3.8MB/s ss #84'
+  - '🇳🇱 NL-家宽 3.8MB/s ss #85'
+  - '🇺🇸 US-家宽 3.8MB/s vmess #86'
+  - '🇳🇱 NL-家宽 3.8MB/s ss #87'
+  - '🇧🇪 BE-家宽 3.7MB/s vmess #88'
+  - '🇱🇻 LV-家宽 3.7MB/s vmess #89'
+  - '🇧🇪 BE-家宽 3.7MB/s vmess #90'
+  - '🇳🇱 NL-家宽 3.7MB/s ss #91'
+  - '🇺🇸 US-家宽 3.7MB/s vmess #92'
+  - '🇵🇱 PL-家宽 3.6MB/s vmess #93'
+  - '🇮🇹 IT-家宽 3.6MB/s vmess #94'
+  - '🇪🇬 EG-家宽 3.6MB/s vmess #95'
+  - '🇳🇱 NL-家宽 3.6MB/s ss #96'
+  - '🇧🇪 BE-家宽 3.6MB/s vmess #97'
+  - '🇳🇱 NL-家宽 3.5MB/s ss #98'
 - name: 🏢 机房
   type: select
   proxies: &id001
-  - '🇸🇬 SG-机房 4.2MB/s ss #3'
-  - '🇸🇬 SG-机房 3.4MB/s ss #4'
-  - '🇸🇬 SG-机房 3.4MB/s ss #5'
-  - '🇸🇬 SG-机房 3.0MB/s ss #6'
-  - '🇽🇽 XX-机房 2.3MB/s vmess #7'
-  - '🇸🇬 SG-机房 2.0MB/s ss #8'
-  - '🇳🇱 NL-机房 5.2MB/s http #9'
-  - '🇩🇪 DE-机房 4.6MB/s vmess #10'
-  - '🇩🇪 DE-机房 4.5MB/s vmess #11'
-  - '🇫🇷 FR-机房 4.5MB/s ss #12'
-  - '🇩🇪 DE-机房 4.4MB/s vmess #13'
-  - '🇺🇸 US-机房 4.4MB/s vmess #14'
-  - '🇩🇪 DE-机房 4.4MB/s ss #15'
-  - '🇺🇸 US-机房 4.4MB/s vmess #16'
-  - '🇺🇸 US-机房 4.3MB/s vmess #17'
-  - '🇺🇸 US-机房 4.2MB/s vmess #18'
-  - '🇺🇸 US-机房 4.1MB/s vmess #19'
-  - '🇩🇪 DE-机房 3.9MB/s vmess #20'
-  - '🇺🇸 US-机房 3.8MB/s vmess #21'
-  - '🇳🇱 NL-机房 3.8MB/s ss #22'
-  - '🇺🇸 US-机房 3.7MB/s vmess #23'
-  - '🇫🇷 FR-机房 3.6MB/s vmess #24'
-  - '🇩🇪 DE-机房 3.4MB/s vmess #25'
-  - '🇬🇧 GB-机房 3.3MB/s ss #26'
+  - '🇳🇱 NL-机房 5.6MB/s http #3'
+  - '🇬🇧 GB-机房 5.4MB/s vless #4'
+  - '🇺🇸 US-机房 4.9MB/s vmess #5'
+  - '🇬🇧 GB-机房 4.7MB/s vless #6'
+  - '🇳🇱 NL-机房 4.7MB/s http #7'
+  - '🇺🇸 US-机房 4.7MB/s vmess #8'
+  - '🇩🇪 DE-机房 4.6MB/s vmess #9'
+  - '🇳🇱 NL-机房 4.5MB/s http #10'
+  - '🇳🇱 NL-机房 4.5MB/s http #11'
+  - '🇩🇪 DE-机房 4.2MB/s ss #12'
+  - '🇩🇪 DE-机房 4.2MB/s vmess #13'
+  - '🇺🇸 US-机房 4.1MB/s vmess #14'
+  - '🇽🇽 XX-机房 4.1MB/s ss #15'
+  - '🇩🇪 DE-机房 4.1MB/s vmess #16'
+  - '🇽🇽 XX-机房 4.0MB/s ss #17'
+  - '🇫🇷 FR-机房 3.7MB/s vmess #18'
+  - '🇺🇸 US-机房 3.7MB/s vmess #19'
+  - '🇩🇪 DE-机房 3.5MB/s vmess #20'
+  - '🇳🇱 NL-机房 3.5MB/s ss #21'
+  - '🇺🇸 US-机房 3.4MB/s vmess #22'
+  - '🇩🇪 DE-机房 3.4MB/s vmess #23'
+  - '🇩🇪 DE-机房 3.3MB/s vmess #24'
+  - '🇺🇸 US-机房 3.3MB/s vmess #25'
+  - '🇩🇪 DE-机房 3.2MB/s vmess #26'
   - '🇩🇪 DE-机房 3.2MB/s vmess #27'
-  - '🇽🇽 XX-机房 3.1MB/s vmess #28'
-  - '🇳🇱 NL-机房 3.1MB/s vmess #29'
+  - '🇺🇸 US-机房 3.2MB/s vmess #28'
+  - '🇽🇽 XX-机房 3.1MB/s vmess #29'
   - '🇺🇸 US-机房 3.1MB/s vmess #30'
-  - '🇽🇽 XX-机房 3.0MB/s ss #31'
+  - '🇩🇪 DE-机房 3.1MB/s vmess #31'
   - '🇩🇪 DE-机房 3.0MB/s ss #32'
-  - '🇽🇽 XX-机房 2.9MB/s ss #33'
-  - '🇩🇪 DE-机房 2.9MB/s vmess #34'
-  - '🇩🇪 DE-机房 2.9MB/s vmess #35'
-  - '🇺🇸 US-机房 2.8MB/s vmess #36'
-  - '🇳🇱 NL-机房 2.7MB/s vmess #37'
-  - '🇩🇪 DE-机房 2.7MB/s ss #38'
-  - '🇩🇪 DE-机房 2.7MB/s vmess #39'
-  - '🇨🇭 CH-机房 2.6MB/s ss #40'
-  - '🇨🇭 CH-机房 2.5MB/s ss #41'
-  - '🇩🇪 DE-机房 2.5MB/s vmess #42'
-  - '🇩🇪 DE-机房 2.4MB/s ss #43'
-  - '🇩🇪 DE-机房 2.4MB/s ss #44'
-  - '🇩🇪 DE-机房 2.3MB/s vmess #45'
-  - '🇬🇧 GB-机房 2.3MB/s ss #46'
-  - '🇩🇪 DE-机房 2.3MB/s ss #47'
-  - '🇳🇱 NL-机房 2.3MB/s hysteria2 #48'
-  - '🇩🇪 DE-机房 2.3MB/s ss #49'
+  - '🇺🇸 US-机房 3.0MB/s vmess #33'
+  - '🇫🇷 FR-机房 2.8MB/s ss #34'
+  - '🇩🇪 DE-机房 2.7MB/s vmess #35'
+  - '🇩🇪 DE-机房 2.6MB/s vmess #36'
+  - '🇩🇪 DE-机房 2.6MB/s ss #37'
+  - '🇽🇽 XX-机房 2.6MB/s ss #38'
+  - '🇨🇭 CH-机房 2.5MB/s ss #39'
+  - '🇩🇪 DE-机房 2.5MB/s ss #40'
+  - '🇩🇪 DE-机房 2.4MB/s vless #41'
+  - '🇩🇪 DE-机房 2.3MB/s ss #42'
+  - '🇨🇭 CH-机房 2.3MB/s ss #43'
+  - '🇩🇪 DE-机房 2.2MB/s ss #44'
+  - '🇺🇸 US-机房 2.2MB/s ss #45'
+  - '🇬🇧 GB-机房 2.2MB/s ss #46'
+  - '🇩🇪 DE-机房 2.2MB/s ss #47'
+  - '🇩🇪 DE-机房 2.2MB/s ss #48'
+  - '🇩🇪 DE-机房 2.2MB/s ss #49'
   - '🇩🇪 DE-机房 2.2MB/s ss #50'
-  - '🇩🇪 DE-机房 2.2MB/s vmess #51'
-  - '🇳🇱 NL-机房 2.2MB/s vless #52'
-  - '🇬🇧 GB-机房 2.2MB/s ss #53'
-  - '🇩🇪 DE-机房 2.2MB/s ss #54'
-  - '🇳🇱 NL-机房 2.1MB/s ss #55'
+  - '🇩🇪 DE-机房 2.2MB/s ss #51'
+  - '🇳🇱 NL-机房 2.1MB/s vmess #52'
+  - '🇩🇪 DE-机房 2.1MB/s ss #53'
+  - '🇳🇱 NL-机房 2.1MB/s ss #54'
+  - '🇩🇪 DE-机房 2.1MB/s ss #55'
   - '🇩🇪 DE-机房 2.1MB/s ss #56'
-  - '🇩🇪 DE-机房 2.1MB/s ss #57'
-  - '🇳🇱 NL-机房 2.1MB/s ss #58'
+  - '🇩🇪 DE-机房 2.0MB/s vless #57'
+  - '🇩🇪 DE-机房 2.0MB/s ss #58'
 - name: 🏢 机房自动
   type: url-test
   url: https://www.google.com/generate_204
@@ -1405,119 +1369,115 @@ proxy-groups:
 - name: 🇸🇬 新加坡
   type: select
   proxies:
-  - '🇸🇬 SG-机房 4.2MB/s ss #3'
-  - '🇸🇬 SG-机房 3.4MB/s ss #4'
-  - '🇸🇬 SG-机房 3.4MB/s ss #5'
-  - '🇸🇬 SG-机房 3.0MB/s ss #6'
-  - '🇸🇬 SG-机房 2.0MB/s ss #8'
-  - '🇸🇬 SG-家宽 3.7MB/s vmess #59'
-  - '🇸🇬 SG-家宽 3.6MB/s vmess #60'
+  - '🇸🇬 SG-家宽 4.9MB/s vmess #59'
+  - '🇸🇬 SG-家宽 3.8MB/s vmess #60'
   - '🇸🇬 SG-家宽 3.5MB/s vmess #61'
-  - '🇸🇬 SG-家宽 3.3MB/s vmess #62'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #63'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #64'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #65'
-  - '🇸🇬 SG-家宽 2.7MB/s vmess #66'
-  - '🇸🇬 SG-家宽 2.5MB/s vmess #67'
+  - '🇸🇬 SG-家宽 3.0MB/s vmess #62'
+  - '🇸🇬 SG-家宽 2.7MB/s vmess #63'
+  - '🇸🇬 SG-家宽 2.6MB/s vmess #64'
+  - '🇸🇬 SG-家宽 2.5MB/s vless #65'
+  - '🇸🇬 SG-家宽 2.4MB/s vmess #66'
+  - '🇸🇬 SG-家宽 2.1MB/s vmess #67'
+  - '🇸🇬 SG-家宽 2.1MB/s vmess #68'
 - name: 🚀 手动选择
   type: select
   proxies:
-  - '🇸🇬 SG-机房 4.2MB/s ss #3'
-  - '🇸🇬 SG-机房 3.4MB/s ss #4'
-  - '🇸🇬 SG-机房 3.4MB/s ss #5'
-  - '🇸🇬 SG-机房 3.0MB/s ss #6'
-  - '🇽🇽 XX-机房 2.3MB/s vmess #7'
-  - '🇸🇬 SG-机房 2.0MB/s ss #8'
-  - '🇳🇱 NL-机房 5.2MB/s http #9'
-  - '🇩🇪 DE-机房 4.6MB/s vmess #10'
-  - '🇩🇪 DE-机房 4.5MB/s vmess #11'
-  - '🇫🇷 FR-机房 4.5MB/s ss #12'
-  - '🇩🇪 DE-机房 4.4MB/s vmess #13'
-  - '🇺🇸 US-机房 4.4MB/s vmess #14'
-  - '🇩🇪 DE-机房 4.4MB/s ss #15'
-  - '🇺🇸 US-机房 4.4MB/s vmess #16'
-  - '🇺🇸 US-机房 4.3MB/s vmess #17'
-  - '🇺🇸 US-机房 4.2MB/s vmess #18'
-  - '🇺🇸 US-机房 4.1MB/s vmess #19'
-  - '🇩🇪 DE-机房 3.9MB/s vmess #20'
-  - '🇺🇸 US-机房 3.8MB/s vmess #21'
-  - '🇳🇱 NL-机房 3.8MB/s ss #22'
-  - '🇺🇸 US-机房 3.7MB/s vmess #23'
-  - '🇫🇷 FR-机房 3.6MB/s vmess #24'
-  - '🇩🇪 DE-机房 3.4MB/s vmess #25'
-  - '🇬🇧 GB-机房 3.3MB/s ss #26'
+  - '🇳🇱 NL-机房 5.6MB/s http #3'
+  - '🇬🇧 GB-机房 5.4MB/s vless #4'
+  - '🇺🇸 US-机房 4.9MB/s vmess #5'
+  - '🇬🇧 GB-机房 4.7MB/s vless #6'
+  - '🇳🇱 NL-机房 4.7MB/s http #7'
+  - '🇺🇸 US-机房 4.7MB/s vmess #8'
+  - '🇩🇪 DE-机房 4.6MB/s vmess #9'
+  - '🇳🇱 NL-机房 4.5MB/s http #10'
+  - '🇳🇱 NL-机房 4.5MB/s http #11'
+  - '🇩🇪 DE-机房 4.2MB/s ss #12'
+  - '🇩🇪 DE-机房 4.2MB/s vmess #13'
+  - '🇺🇸 US-机房 4.1MB/s vmess #14'
+  - '🇽🇽 XX-机房 4.1MB/s ss #15'
+  - '🇩🇪 DE-机房 4.1MB/s vmess #16'
+  - '🇽🇽 XX-机房 4.0MB/s ss #17'
+  - '🇫🇷 FR-机房 3.7MB/s vmess #18'
+  - '🇺🇸 US-机房 3.7MB/s vmess #19'
+  - '🇩🇪 DE-机房 3.5MB/s vmess #20'
+  - '🇳🇱 NL-机房 3.5MB/s ss #21'
+  - '🇺🇸 US-机房 3.4MB/s vmess #22'
+  - '🇩🇪 DE-机房 3.4MB/s vmess #23'
+  - '🇩🇪 DE-机房 3.3MB/s vmess #24'
+  - '🇺🇸 US-机房 3.3MB/s vmess #25'
+  - '🇩🇪 DE-机房 3.2MB/s vmess #26'
   - '🇩🇪 DE-机房 3.2MB/s vmess #27'
-  - '🇽🇽 XX-机房 3.1MB/s vmess #28'
-  - '🇳🇱 NL-机房 3.1MB/s vmess #29'
+  - '🇺🇸 US-机房 3.2MB/s vmess #28'
+  - '🇽🇽 XX-机房 3.1MB/s vmess #29'
   - '🇺🇸 US-机房 3.1MB/s vmess #30'
-  - '🇽🇽 XX-机房 3.0MB/s ss #31'
+  - '🇩🇪 DE-机房 3.1MB/s vmess #31'
   - '🇩🇪 DE-机房 3.0MB/s ss #32'
-  - '🇽🇽 XX-机房 2.9MB/s ss #33'
-  - '🇩🇪 DE-机房 2.9MB/s vmess #34'
-  - '🇩🇪 DE-机房 2.9MB/s vmess #35'
-  - '🇺🇸 US-机房 2.8MB/s vmess #36'
-  - '🇳🇱 NL-机房 2.7MB/s vmess #37'
-  - '🇩🇪 DE-机房 2.7MB/s ss #38'
-  - '🇩🇪 DE-机房 2.7MB/s vmess #39'
-  - '🇨🇭 CH-机房 2.6MB/s ss #40'
-  - '🇨🇭 CH-机房 2.5MB/s ss #41'
-  - '🇩🇪 DE-机房 2.5MB/s vmess #42'
-  - '🇩🇪 DE-机房 2.4MB/s ss #43'
-  - '🇩🇪 DE-机房 2.4MB/s ss #44'
-  - '🇩🇪 DE-机房 2.3MB/s vmess #45'
-  - '🇬🇧 GB-机房 2.3MB/s ss #46'
-  - '🇩🇪 DE-机房 2.3MB/s ss #47'
-  - '🇳🇱 NL-机房 2.3MB/s hysteria2 #48'
-  - '🇩🇪 DE-机房 2.3MB/s ss #49'
+  - '🇺🇸 US-机房 3.0MB/s vmess #33'
+  - '🇫🇷 FR-机房 2.8MB/s ss #34'
+  - '🇩🇪 DE-机房 2.7MB/s vmess #35'
+  - '🇩🇪 DE-机房 2.6MB/s vmess #36'
+  - '🇩🇪 DE-机房 2.6MB/s ss #37'
+  - '🇽🇽 XX-机房 2.6MB/s ss #38'
+  - '🇨🇭 CH-机房 2.5MB/s ss #39'
+  - '🇩🇪 DE-机房 2.5MB/s ss #40'
+  - '🇩🇪 DE-机房 2.4MB/s vless #41'
+  - '🇩🇪 DE-机房 2.3MB/s ss #42'
+  - '🇨🇭 CH-机房 2.3MB/s ss #43'
+  - '🇩🇪 DE-机房 2.2MB/s ss #44'
+  - '🇺🇸 US-机房 2.2MB/s ss #45'
+  - '🇬🇧 GB-机房 2.2MB/s ss #46'
+  - '🇩🇪 DE-机房 2.2MB/s ss #47'
+  - '🇩🇪 DE-机房 2.2MB/s ss #48'
+  - '🇩🇪 DE-机房 2.2MB/s ss #49'
   - '🇩🇪 DE-机房 2.2MB/s ss #50'
-  - '🇩🇪 DE-机房 2.2MB/s vmess #51'
-  - '🇳🇱 NL-机房 2.2MB/s vless #52'
-  - '🇬🇧 GB-机房 2.2MB/s ss #53'
-  - '🇩🇪 DE-机房 2.2MB/s ss #54'
-  - '🇳🇱 NL-机房 2.1MB/s ss #55'
+  - '🇩🇪 DE-机房 2.2MB/s ss #51'
+  - '🇳🇱 NL-机房 2.1MB/s vmess #52'
+  - '🇩🇪 DE-机房 2.1MB/s ss #53'
+  - '🇳🇱 NL-机房 2.1MB/s ss #54'
+  - '🇩🇪 DE-机房 2.1MB/s ss #55'
   - '🇩🇪 DE-机房 2.1MB/s ss #56'
-  - '🇩🇪 DE-机房 2.1MB/s ss #57'
-  - '🇳🇱 NL-机房 2.1MB/s ss #58'
-  - '🇸🇬 SG-家宽 3.7MB/s vmess #59'
-  - '🇸🇬 SG-家宽 3.6MB/s vmess #60'
+  - '🇩🇪 DE-机房 2.0MB/s vless #57'
+  - '🇩🇪 DE-机房 2.0MB/s ss #58'
+  - '🇸🇬 SG-家宽 4.9MB/s vmess #59'
+  - '🇸🇬 SG-家宽 3.8MB/s vmess #60'
   - '🇸🇬 SG-家宽 3.5MB/s vmess #61'
-  - '🇸🇬 SG-家宽 3.3MB/s vmess #62'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #63'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #64'
-  - '🇸🇬 SG-家宽 3.2MB/s vmess #65'
-  - '🇸🇬 SG-家宽 2.7MB/s vmess #66'
-  - '🇸🇬 SG-家宽 2.5MB/s vmess #67'
-  - '🇳🇱 NL-家宽 6.8MB/s ss #68'
-  - '🇧🇪 BE-家宽 6.5MB/s vmess #69'
-  - '🇺🇸 US-家宽 6.0MB/s vmess #70'
-  - '🇳🇱 NL-家宽 5.9MB/s ss #71'
-  - '🇪🇬 EG-家宽 5.8MB/s vmess #72'
-  - '🇧🇪 BE-家宽 5.5MB/s vmess #73'
-  - '🇧🇪 BE-家宽 5.3MB/s vmess #74'
-  - '🇳🇱 NL-家宽 5.2MB/s ss #75'
-  - '🇵🇱 PL-家宽 4.8MB/s vmess #76'
-  - '🇳🇱 NL-家宽 4.6MB/s ss #77'
-  - '🇬🇧 GB-家宽 4.5MB/s vmess #78'
-  - '🇳🇱 NL-家宽 4.4MB/s ss #79'
-  - '🇳🇱 NL-家宽 4.3MB/s vless #80'
-  - '🇱🇻 LV-家宽 4.3MB/s vmess #81'
-  - '🇳🇱 NL-家宽 4.2MB/s vmess #82'
-  - '🇫🇷 FR-家宽 4.2MB/s vmess #83'
-  - '🇺🇸 US-家宽 4.1MB/s vmess #84'
-  - '🇱🇹 LT-家宽 4.1MB/s vmess #85'
-  - '🇩🇪 DE-家宽 4.1MB/s vmess #86'
-  - '🇹🇯 TJ-家宽 4.1MB/s vmess #87'
-  - '🇺🇸 US-家宽 4.0MB/s vmess #88'
-  - '🇪🇪 EE-家宽 4.0MB/s vmess #89'
-  - '🇷🇸 RS-家宽 4.0MB/s vmess #90'
-  - '🇳🇱 NL-家宽 4.0MB/s ss #91'
-  - '🇺🇸 US-家宽 3.9MB/s vmess #92'
-  - '🇳🇱 NL-家宽 3.9MB/s vless #93'
-  - '🇳🇱 NL-家宽 3.9MB/s vless #94'
-  - '🇳🇱 NL-家宽 3.8MB/s vmess #95'
-  - '🇳🇱 NL-家宽 3.8MB/s ss #96'
-  - '🇧🇪 BE-家宽 3.8MB/s vmess #97'
-  - '🇹🇲 TM-家宽 3.8MB/s vmess #98'
+  - '🇸🇬 SG-家宽 3.0MB/s vmess #62'
+  - '🇸🇬 SG-家宽 2.7MB/s vmess #63'
+  - '🇸🇬 SG-家宽 2.6MB/s vmess #64'
+  - '🇸🇬 SG-家宽 2.5MB/s vless #65'
+  - '🇸🇬 SG-家宽 2.4MB/s vmess #66'
+  - '🇸🇬 SG-家宽 2.1MB/s vmess #67'
+  - '🇸🇬 SG-家宽 2.1MB/s vmess #68'
+  - '🇳🇱 NL-家宽 6.4MB/s ss #69'
+  - '🇳🇱 NL-家宽 6.3MB/s ss #70'
+  - '🇳🇱 NL-家宽 6.0MB/s ss #71'
+  - '🇳🇱 NL-家宽 5.2MB/s ss #72'
+  - '🇳🇱 NL-家宽 4.9MB/s ss #73'
+  - '🇳🇱 NL-家宽 4.6MB/s ss #74'
+  - '🇳🇱 NL-家宽 4.3MB/s ss #75'
+  - '🇳🇱 NL-家宽 4.2MB/s ss #76'
+  - '🇳🇱 NL-家宽 4.0MB/s ss #77'
+  - '🇫🇷 FR-家宽 4.0MB/s vmess #78'
+  - '🇬🇧 GB-家宽 4.0MB/s vmess #79'
+  - '🇳🇱 NL-家宽 4.0MB/s ss #80'
+  - '🇳🇱 NL-家宽 3.9MB/s ss #81'
+  - '🇧🇪 BE-家宽 3.9MB/s vmess #82'
+  - '🇧🇪 BE-家宽 3.9MB/s vmess #83'
+  - '🇳🇱 NL-家宽 3.8MB/s ss #84'
+  - '🇳🇱 NL-家宽 3.8MB/s ss #85'
+  - '🇺🇸 US-家宽 3.8MB/s vmess #86'
+  - '🇳🇱 NL-家宽 3.8MB/s ss #87'
+  - '🇧🇪 BE-家宽 3.7MB/s vmess #88'
+  - '🇱🇻 LV-家宽 3.7MB/s vmess #89'
+  - '🇧🇪 BE-家宽 3.7MB/s vmess #90'
+  - '🇳🇱 NL-家宽 3.7MB/s ss #91'
+  - '🇺🇸 US-家宽 3.7MB/s vmess #92'
+  - '🇵🇱 PL-家宽 3.6MB/s vmess #93'
+  - '🇮🇹 IT-家宽 3.6MB/s vmess #94'
+  - '🇪🇬 EG-家宽 3.6MB/s vmess #95'
+  - '🇳🇱 NL-家宽 3.6MB/s ss #96'
+  - '🇧🇪 BE-家宽 3.6MB/s vmess #97'
+  - '🇳🇱 NL-家宽 3.5MB/s ss #98'
   - Altare-Hy2
   - Altare-VLESS
   - Railway-SG-VLESS
